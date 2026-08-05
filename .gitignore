@@ -1,0 +1,10 @@
+# Claude Code 로컬 설정 (개인 PC 전용, 공유하지 않음)
+.claude/settings.local.json
+
+# 용량이 큰 교재 파일 (저장소에 올리지 않음)
+day3.pdf
+
+# 운영체제가 자동으로 만드는 파일
+Thumbs.db
+desktop.ini
+.DS_Store

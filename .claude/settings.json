@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"c:/Users/rkdld/OneDrive/Desktop/ai-agent/my-work-agent/.claude/hooks/block-loanwords.js\"",
+            "statusMessage": "외래어 검사 중...",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
