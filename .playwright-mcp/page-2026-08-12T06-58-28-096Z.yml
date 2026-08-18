@@ -1,0 +1,72 @@
+- generic [ref=f1e2]:
+  - paragraph [ref=f1e3]:
+    - generic [ref=f1e4]: 연습용 화면 - 아직 여기서 일을 시킬 수는 없습니다.
+    - generic [ref=f1e5]: 움직이는 것은 미리 넣어둔 결과를 순서대로 보여주는 것입니다. 담당자를 실제로 부르는 건 다음 주에 붙입니다.
+  - heading "회의록 처리팀 사무실" [level=1] [ref=f1e6]
+  - paragraph [ref=f1e7]: 평소에는 네 명 다 자리에 앉아 있습니다. 단추를 누르면 재료가 첫 칸부터 흘러가고, 서류를 받은 담당자만 자세를 세우고 일합니다.
+  - generic [ref=f1e8]:
+    - button "한 바퀴 돌리기" [disabled] [ref=f1e9]
+    - button "처음으로" [disabled] [ref=f1e10]
+    - generic [ref=f1e11]: 1/4 - 모으미(collect) 자리로 넘기는 중
+  - generic [ref=f1e15]:
+    - generic [ref=f1e16]: 재료함
+    - generic [ref=f1e23]:
+      - generic [ref=f1e27]:
+        - text: 모으미
+        - generic [ref=f1e28]: 앉아 있음
+      - generic [ref=f1e29]: 일하는 중...
+      - generic [ref=f1e53]:
+        - generic [ref=f1e54]: collect
+        - generic [ref=f1e55]: 회의록 원문에서 개요와 발언만 골라 모은다
+        - generic [ref=f1e56]: "맡은 사람 : 최유라"
+        - generic [ref=f1e57]: 대기 중
+        - generic [ref=f1e60]: 판단 기준발언인지 잡담인지 — 안건과 무관하면 버립니다.
+    - generic [ref=f1e64]:
+      - generic [ref=f1e68]:
+        - text: 간추리
+        - generic [ref=f1e69]: 앉아 있음
+      - generic [ref=f1e70]: 일하는 중...
+      - generic [ref=f1e94]:
+        - generic [ref=f1e95]: summarize
+        - generic [ref=f1e96]: 결정된 것만 골라 핵심 세 줄과 할 일로 줄인다
+        - generic [ref=f1e97]: "맡은 사람 : 최유라"
+        - generic [ref=f1e98]: 대기 중
+        - generic [ref=f1e101]: 판단 기준결정인지 논의인지 — 결정된 것만 핵심 세 줄에 올립니다.
+    - generic [ref=f1e105]:
+      - generic [ref=f1e109]:
+        - text: 꼼꼼이
+        - generic [ref=f1e110]: 앉아 있음
+      - generic [ref=f1e111]: 일하는 중...
+      - generic [ref=f1e135]:
+        - generic [ref=f1e136]: verify
+        - generic [ref=f1e137]: 항목마다 통과와 반려를 가른다
+        - generic [ref=f1e138]: "맡은 사람 : 최유라"
+        - generic [ref=f1e139]: 대기 중
+        - generic [ref=f1e142]: 판단 기준담당자가 없으면 반려 · 기한이 없으면 반려 · 원문에 근거 없는 수치는 반려.
+    - generic [ref=f1e146]:
+      - generic [ref=f1e150]:
+        - text: 마무리
+        - generic [ref=f1e151]: 앉아 있음
+      - generic [ref=f1e152]: 일하는 중...
+      - generic [ref=f1e176]:
+        - generic [ref=f1e177]: report
+        - generic [ref=f1e178]: 통과한 것만 모아 보고서를 만든다
+        - generic [ref=f1e179]: "맡은 사람 : 최유라"
+        - generic [ref=f1e180]: 대기 중
+        - generic [ref=f1e183]: 판단 기준확인된 수치인지 — 미확정 값은 올리지 않습니다.
+    - generic [ref=f1e187]: 결과함
+  - generic [ref=f1e191]: "=== 한 바퀴 돌리기 시작 === 처음 넣을 재료 : collect/input-sample.md"
+  - generic [ref=f1e192]:
+    - paragraph [ref=f1e193]: 이 화면에 대해
+    - list [ref=f1e194]:
+      - listitem [ref=f1e195]: 명패의 부르는 이름과 카드 맨 아래 판단 기준을 나란히 보세요. 이름이 꼼꼼해서 꼼꼼한 게 아니라, 지시문에 그렇게 적혀 있어서 그렇게 동작합니다.
+      - listitem [ref=f1e196]:
+        - text: 이름·하는 일·맡은 사람은
+        - code [ref=f1e197]: team.md
+        - text: 에서, 판단 기준은
+        - code [ref=f1e198]: .claude/agents/
+        - text: 의 각 정의 파일에서, 받은 것·내놓은 것은 각 칸 폴더의
+        - code [ref=f1e199]: result.md
+        - text: 에서 그대로 가져왔습니다.
+      - listitem [ref=f1e200]: 움직임은 미리 넣어둔 결과를 순서대로 보여주는 것입니다. 이 화면이 담당자를 실제로 부르지는 않습니다.
+      - listitem [ref=f1e201]: 그림은 인터넷에서 받아오지 않고 이 파일 안에 픽셀로 직접 그렸습니다. 인터넷이 없어도 그대로 뜹니다.

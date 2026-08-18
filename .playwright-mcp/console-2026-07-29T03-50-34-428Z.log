@@ -1,0 +1,192 @@
+[    2699ms] [LOG] Going to iterate over instancesSettings @ https://assets.adobedtm.com/0f2de1d5b89a/565c2aeb0d39/launch-560e54b3e83c.min.js:10
+[    3549ms] [WARNING] Adobe Client Data Layer v2.0.2 has already been imported/initialized on this page. You may be erroneously loading it a second time. @ https://www.ibm.com/etc.clientlibs/core/wcm/components/commons/datalayer/v1/clientlibs/core.wcm.components.commons.datalayer.v1.lc-70264651675213ed7f7cc5a02a00f621-lc.min.js:57
+[    3760ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    3760ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    3867ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    3867ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    3867ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    3868ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    3868ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    3869ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    3946ms] [WARNING] Attempting to re-define cds-button @ https://1.www.s81c.com/common/carbon/web-components/version/v2.21.0/carbon-element-017b212d.js:82
+[    3947ms] [WARNING] Attempting to re-define cds-modal-close-button @ https://1.www.s81c.com/common/carbon/web-components/version/v2.21.0/carbon-element-017b212d.js:82
+[    3972ms] [WARNING] Attempting to re-define c4d-expressive-modal @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    3975ms] [WARNING] Attempting to re-define cds-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    3975ms] [WARNING] Attempting to re-define c4d-expressive-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    3975ms] [WARNING] Attempting to re-define c4d-lightbox-image-viewer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    3976ms] [WARNING] Attempting to re-define cds-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    3977ms] [WARNING] Attempting to re-define c4d-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    3977ms] [WARNING] Attempting to re-define c4d-image @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    3977ms] [WARNING] Attempting to re-define c4d-video-player-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    3978ms] [WARNING] Attempting to re-define c4d-video-player-composite-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    3981ms] [WARNING] Attempting to re-define c4d-video-player-container-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-lightbox-media-viewer.lc-a451905bb6e966133c7f74a9c7503296-lc.min.js:37
+[    4026ms] [WARNING] Attempting to re-define cds-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-item.lc-dd8adfdda1071c823a6e693a760b8df5-lc.min.js:1
+[    4056ms] [WARNING] Attempting to re-define c4d-expressive-modal @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-image.lc-b8a6b6c314bdb2638177f027ac8ce002-lc.min.js:1
+[    4057ms] [WARNING] Attempting to re-define cds-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-image.lc-b8a6b6c314bdb2638177f027ac8ce002-lc.min.js:1
+[    4057ms] [WARNING] Attempting to re-define c4d-expressive-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-image.lc-b8a6b6c314bdb2638177f027ac8ce002-lc.min.js:1
+[    4058ms] [WARNING] Attempting to re-define c4d-lightbox-image-viewer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-image.lc-b8a6b6c314bdb2638177f027ac8ce002-lc.min.js:1
+[    4060ms] [WARNING] Attempting to re-define cds-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-image.lc-b8a6b6c314bdb2638177f027ac8ce002-lc.min.js:1
+[    4061ms] [WARNING] Attempting to re-define c4d-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-image.lc-b8a6b6c314bdb2638177f027ac8ce002-lc.min.js:1
+[    4061ms] [WARNING] Attempting to re-define c4d-image @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-image.lc-b8a6b6c314bdb2638177f027ac8ce002-lc.min.js:1
+[    4066ms] [WARNING] Attempting to re-define cds-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cweb-button.lc-268589677bf6d98b4d3eb03b7d77dd12-lc.min.js:1
+[    4116ms] [WARNING] Attempting to re-define cds-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4117ms] [WARNING] Attempting to re-define c4d-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4118ms] [WARNING] The c4d-buton-cta component has been deprecated. All its features have been absorbed into
+  the base c4d-button component. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:79
+[    4118ms] [WARNING] Attempting to re-define cds-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4133ms] [WARNING] Attempting to re-define c4d-expressive-modal @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4134ms] [WARNING] Attempting to re-define cds-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4134ms] [WARNING] Attempting to re-define c4d-expressive-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4135ms] [WARNING] Attempting to re-define c4d-lightbox-image-viewer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4135ms] [WARNING] Attempting to re-define c4d-image @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4142ms] [WARNING] Attempting to re-define c4d-link-with-icon @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4144ms] [WARNING] The c4d-card-cta component has been deprecated. All its features have been absorbed into
+  the base c4d-card component. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:359
+[    4145ms] [WARNING] The card-link component has been deprecated in favor of the card (link variant) component. See card documentation for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:359
+[    4146ms] [WARNING] The c4d-feature-cta component has been deprecated. All its features have been absorbed into
+  the base c4d-feature-card component. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:379
+[    4152ms] [WARNING] The c4d-feature-cta component has been deprecated. All its features have been absorbed into
+  the base c4d-feature-card component. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:383
+[    4154ms] [WARNING] Attempting to re-define c4d-video-player-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4155ms] [WARNING] Attempting to re-define c4d-video-player-composite-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4158ms] [WARNING] Attempting to re-define c4d-video-player-container-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4158ms] [WARNING] Attempting to re-define c4d-lightbox-video-player @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4158ms] [WARNING] Attempting to re-define c4d-lightbox-video-player-composite @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:1
+[    4161ms] [WARNING] The c4d-cta component has been deprecated in favor of the c4d-card, c4d-feature-card, c4d-link-with-icon,
+  and c4d-button-group. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cibm-cta.lc-fb6c62d71c6b1c998d8d2979b1453237-lc.min.js:508
+[    4365ms] [WARNING] Attempting to re-define cds-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-link-list.lc-8a977707d3503b45fd39eb5bf3358f30-lc.min.js:1
+[    4367ms] [WARNING] Attempting to re-define c4d-link-with-icon @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-link-list.lc-8a977707d3503b45fd39eb5bf3358f30-lc.min.js:1
+[    4423ms] [WARNING] Attempting to re-define cds-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4424ms] [WARNING] Attempting to re-define cds-unordered-list @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4424ms] [WARNING] Attempting to re-define cds-ordered-list @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4424ms] [WARNING] Attempting to re-define cds-list-item @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4425ms] [WARNING] Attempting to re-define c4d-markdown @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4428ms] [WARNING] Attempting to re-define cds-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4428ms] [WARNING] Attempting to re-define c4d-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4429ms] [WARNING] Attempting to re-define c4d-button-group-item @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4429ms] [WARNING] Attempting to re-define c4d-button-cta @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4430ms] [WARNING] The c4d-buton-cta component has been deprecated. All its features have been absorbed into
+  the base c4d-button component. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:145
+[    4430ms] [WARNING] Attempting to re-define c4d-card @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4431ms] [WARNING] Attempting to re-define c4d-card-heading @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4431ms] [WARNING] Attempting to re-define c4d-expressive-modal @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4432ms] [WARNING] Attempting to re-define cds-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4432ms] [WARNING] Attempting to re-define c4d-expressive-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4432ms] [WARNING] Attempting to re-define c4d-lightbox-image-viewer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4433ms] [WARNING] Attempting to re-define c4d-image @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4433ms] [WARNING] Attempting to re-define c4d-card-cta-image @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4433ms] [WARNING] Attempting to re-define c4d-link-with-icon @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4434ms] [WARNING] Attempting to re-define c4d-card-footer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4434ms] [WARNING] Attempting to re-define c4d-card-cta-footer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4434ms] [WARNING] Attempting to re-define c4d-card-cta @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4434ms] [WARNING] The c4d-card-cta component has been deprecated. All its features have been absorbed into
+  the base c4d-card component. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:401
+[    4434ms] [WARNING] Attempting to re-define c4d-card-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4434ms] [WARNING] The card-link component has been deprecated in favor of the card (link variant) component. See card documentation for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:401
+[    4434ms] [WARNING] Attempting to re-define c4d-card-link-heading @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4434ms] [WARNING] Attempting to re-define c4d-card-link-cta @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4435ms] [WARNING] Attempting to re-define c4d-feature-card @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4435ms] [WARNING] Attempting to re-define c4d-feature-card-footer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4435ms] [WARNING] Attempting to re-define c4d-feature-cta-footer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4435ms] [WARNING] Attempting to re-define c4d-card-eyebrow @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4435ms] [WARNING] Attempting to re-define c4d-feature-cta @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4435ms] [WARNING] The c4d-feature-cta component has been deprecated. All its features have been absorbed into
+  the base c4d-feature-card component. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:421
+[    4435ms] [WARNING] Attempting to re-define c4d-text-cta @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4436ms] [WARNING] The c4d-feature-cta component has been deprecated. All its features have been absorbed into
+  the base c4d-feature-card component. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:425
+[    4436ms] [WARNING] Attempting to re-define c4d-link-list-item-cta @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4438ms] [WARNING] Attempting to re-define c4d-video-player-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4438ms] [WARNING] Attempting to re-define c4d-video-player-composite-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4442ms] [WARNING] Attempting to re-define c4d-video-player-container-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4442ms] [WARNING] Attempting to re-define c4d-lightbox-video-player @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4442ms] [WARNING] Attempting to re-define c4d-lightbox-video-player-composite @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4443ms] [WARNING] Attempting to re-define c4d-video-cta-composite @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4443ms] [WARNING] Attempting to re-define c4d-video-cta-container @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-group.lc-fdc00e0e1dca02be8dd4030a7511d869-lc.min.js:1
+[    4467ms] [WARNING] Attempting to re-define cds-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4470ms] [WARNING] Attempting to re-define c4d-card @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4470ms] [WARNING] Attempting to re-define c4d-card-eyebrow @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4470ms] [WARNING] Attempting to re-define c4d-link-with-icon @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4471ms] [WARNING] Attempting to re-define c4d-card-footer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4471ms] [WARNING] Attempting to re-define c4d-card-heading @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4471ms] [WARNING] Attempting to re-define c4d-expressive-modal @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4472ms] [WARNING] Attempting to re-define cds-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4472ms] [WARNING] Attempting to re-define c4d-expressive-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4472ms] [WARNING] Attempting to re-define c4d-lightbox-image-viewer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4473ms] [WARNING] Attempting to re-define cds-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4474ms] [WARNING] Attempting to re-define c4d-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4475ms] [WARNING] Attempting to re-define c4d-image @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-card.lc-984bbd991cef2410518ef43d88fe72a0-lc.min.js:1
+[    4820ms] [WARNING] Attempting to re-define c4d-content-block @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4822ms] [WARNING] The content-block-cards component has been deprecated in favor of the content-section/block and card-group component. See content-section/block and card-group documentation for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:28
+[    4832ms] [WARNING] Attempting to re-define cds-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4834ms] [WARNING] Attempting to re-define c4d-card @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4834ms] [WARNING] Attempting to re-define c4d-card-eyebrow @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4834ms] [WARNING] Attempting to re-define c4d-link-with-icon @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4835ms] [WARNING] Attempting to re-define c4d-card-footer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4835ms] [WARNING] Attempting to re-define c4d-card-heading @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4835ms] [WARNING] Attempting to re-define c4d-expressive-modal @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4836ms] [WARNING] Attempting to re-define cds-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4836ms] [WARNING] Attempting to re-define c4d-expressive-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4836ms] [WARNING] Attempting to re-define c4d-lightbox-image-viewer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4836ms] [WARNING] Attempting to re-define cds-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4837ms] [WARNING] Attempting to re-define c4d-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4837ms] [WARNING] Attempting to re-define c4d-image @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4837ms] [WARNING] Attempting to re-define c4d-image-logo @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4838ms] [WARNING] Attempting to re-define c4d-card-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4838ms] [WARNING] The card-link component has been deprecated in favor of the card (link variant) component. See card documentation for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:372
+[    4841ms] [WARNING] Attempting to re-define c4d-card-link-heading @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4841ms] [WARNING] Attempting to re-define c4d-card-cta-footer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4841ms] [WARNING] Attempting to re-define c4d-card-link-cta @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4842ms] [WARNING] The card-group-card-link-item component has been deprecated in favor of default card or with content-item. See card-group documentation for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:384
+[    4843ms] [WARNING] Attempting to re-define c4d-video-player-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4843ms] [WARNING] Attempting to re-define c4d-video-player-composite-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4846ms] [WARNING] Attempting to re-define c4d-video-player-container-v7 @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4846ms] [WARNING] Attempting to re-define c4d-lightbox-video-player @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4847ms] [WARNING] Attempting to re-define c4d-lightbox-video-player-composite @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4847ms] [WARNING] Attempting to re-define c4d-video-cta-composite @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4847ms] [WARNING] Attempting to re-define c4d-video-cta-container @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-content-block-cards.lc-c5d1af3f9c76ebd75f807f60deda41e7-lc.min.js:1
+[    4874ms] [WARNING] Attempting to re-define c4d-content-block @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4875ms] [WARNING] Attempting to re-define cds-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4875ms] [WARNING] Attempting to re-define cds-unordered-list @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4875ms] [WARNING] Attempting to re-define cds-ordered-list @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4876ms] [WARNING] Attempting to re-define cds-list-item @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4876ms] [WARNING] Attempting to re-define c4d-markdown @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4877ms] [WARNING] Attempting to re-define c4d-content-block-heading @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4877ms] [WARNING] Attempting to re-define c4d-content-item @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4877ms] [WARNING] Attempting to re-define c4d-content-item-paragraph @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4877ms] [WARNING] Attempting to re-define c4d-content-item-copy @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4877ms] [WARNING] Attempting to re-define c4d-content-item-heading @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4878ms] [WARNING] Attempting to re-define c4d-link-with-icon @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4879ms] [WARNING] Attempting to re-define cds-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4880ms] [WARNING] Attempting to re-define c4d-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4880ms] [WARNING] Attempting to re-define c4d-button-group-item @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4885ms] [WARNING] The cta-block component has been deprecated in favor of the content-section/block and content-item components. See content-section/block and content-items documentation for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:210
+[    4886ms] [WARNING] The cta-block-item-row component has been deprecated in favor of the content-section/block and content-item components. See content-section/block and content-items documentation for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:210
+[    4894ms] [WARNING] The cta-block-item component has been deprecated in favor of the content-section/block and content-item components. See content-section/block and content-items documentation for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:230
+[    4895ms] [WARNING] Attempting to re-define c4d-text-cta @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:1
+[    4895ms] [WARNING] The c4d-feature-cta component has been deprecated. All its features have been absorbed into
+  the base c4d-feature-card component. See migration guide for more information. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cta-block.lc-8c560ee55c450f4e9e06d5f9a124673c-lc.min.js:239
+[    4944ms] [WARNING] Attempting to re-define cds-dropdown @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4945ms] [WARNING] Attempting to re-define c4d-expressive-modal @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4945ms] [WARNING] Attempting to re-define cds-modal-header @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4945ms] [WARNING] Attempting to re-define cds-modal-heading @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4946ms] [WARNING] Attempting to re-define cds-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4946ms] [WARNING] Attempting to re-define c4d-expressive-modal-close-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4946ms] [WARNING] Attempting to re-define cds-link @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4947ms] [WARNING] Attempting to re-define c4d-link-with-icon @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4950ms] [WARNING] Attempting to re-define c4d-card @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4951ms] [WARNING] Attempting to re-define c4d-card-heading @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4951ms] [WARNING] Attempting to re-define c4d-card-footer @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4972ms] [WARNING] <c4d-footer>: locale-button slot is deprecated and will be removed. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:16
+[    4978ms] [ERROR] Refused to set unsafe header "origin" @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-footer.lc-39c0cac24775aec8af61c79fb70ca009-lc.min.js:1
+[    4991ms] [WARNING] Attempting to re-define cds-button @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cweb-code-snippet.lc-24f99d6b7c4ddaab098e859bb80a2bd4-lc.min.js:1
+[    4992ms] [WARNING] Attempting to re-define cds-button-set-base @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cweb-code-snippet.lc-24f99d6b7c4ddaab098e859bb80a2bd4-lc.min.js:1
+[    4992ms] [WARNING] Attempting to re-define cds-button-set @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cweb-code-snippet.lc-24f99d6b7c4ddaab098e859bb80a2bd4-lc.min.js:1
+[    4992ms] [WARNING] Attempting to re-define cds-button-skeleton @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-cweb-code-snippet.lc-24f99d6b7c4ddaab098e859bb80a2bd4-lc.min.js:1
+[    5149ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    5149ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    5201ms] [WARNING] Warning: c4d-masthead's "navLinks" property is deprecated. Use "l0Data" property instead. @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-masthead-container.lc-7dce7de0786a01feb617055aa1e84f2b-lc.min.js:1272
+[    5427ms] [LOG] Fetched Data: {categories: Array(1)} @ https://www.ibm.com/etc.clientlibs/adobe-cms/clientlibs/clientlib-new-design.lc-d512509cc4e86661b00f0ed84fb1c77d-lc.min.js:2
+[    5465ms] [LOG] Smartling Context Tracker is enabled. @ https://d2c7xlmseob604.cloudfront.net/tracker.min.js:0
+[    6943ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www-api.ibm.com/unified-chat/frontend/chat-widget/v1/auth/status:0
+[    7686ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.ibm.com/services/marketo/lead-info?mkt=id%3A298-RSE-650%26token%3A_mch-ibm.com-5f1c1af1bd5ecb5309d0457a7d508c56:0

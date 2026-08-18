@@ -1,0 +1,938 @@
+- generic [active] [ref=f20e1]:
+  - generic [ref=f20e4]:
+    - generic [ref=f20e7]:
+      - generic [ref=f20e9]:
+        - generic:
+          - navigation "Skip to content":
+            - link "Skip to content" [ref=f20e10] [cursor=pointer]:
+              - /url: "#main-content"
+          - link "IBM logo" [ref=f20e13] [cursor=pointer]:
+            - /url: https://www.ibm.com/
+        - generic [ref=f20e19]:
+          - navigation "Primary navigation" [ref=f20e23]:
+            - generic [ref=f20e25]:
+              - generic:
+                - button "소프트웨어" [ref=f20e27] [cursor=pointer]
+                - button "인프라" [ref=f20e31] [cursor=pointer]
+                - generic "컨설팅" [ref=f20e34]:
+                  - link "컨설팅" [ref=f20e35] [cursor=pointer]:
+                    - /url: https://www.ibm.com/kr-ko/consulting?lnk=L0G
+                - button "지원" [ref=f20e39] [cursor=pointer]
+                - generic "Think" [ref=f20e42]:
+                  - link "Think" [ref=f20e43] [cursor=pointer]:
+                    - /url: https://www.ibm.com/kr-ko/think
+          - button "Open IBM search field" [ref=f20e48] [cursor=pointer]
+        - generic [ref=f20e51]:
+          - generic:
+            - generic:
+              - link "Contact" [ref=f20e53] [cursor=pointer]:
+                - /url: javascript:void 0
+              - button [ref=f20e57] [cursor=pointer]
+              - generic [ref=f20e60]:
+                - button "User profile" [ref=f20e61] [cursor=pointer]
+                - generic: My IBM
+                - generic: 로그인
+      - generic [ref=f20e65]:
+        - link "Think" [ref=f20e68] [cursor=pointer]:
+          - /url: https://www.ibm.com/kr-ko/think
+        - generic [ref=f20e69]:
+          - button [ref=f20e70]
+          - list [ref=f20e75]:
+            - listitem [ref=f20e76]:
+              - button "Think 2026" [ref=f20e77]
+            - listitem [ref=f20e80]:
+              - link "AI" [ref=f20e81] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/think/artificial-intelligence
+            - listitem [ref=f20e82]:
+              - link "클라우드" [ref=f20e83] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/think/cloud
+            - listitem [ref=f20e84]:
+              - link "보안" [ref=f20e85] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/think/security
+            - listitem [ref=f20e86]:
+              - link "뉴스" [ref=f20e87] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/think/news
+            - listitem [ref=f20e88]:
+              - button "팟캐스트" [ref=f20e89]
+            - listitem [ref=f20e92]:
+              - button "동영상" [ref=f20e93]
+            - listitem [ref=f20e96]:
+              - button "보고서" [ref=f20e97]
+            - listitem [ref=f20e100]:
+              - button "이벤트" [ref=f20e101]
+            - listitem [ref=f20e104]:
+              - button "더 보기" [ref=f20e105]
+          - button [ref=f20e108]
+        - link "구독하기" [ref=f20e113] [cursor=pointer]:
+          - /url: https://www.ibm.com/kr-ko/forms/news-mkt-52954
+    - heading "AI 에이전트란 무엇인가요?" [level=1] [ref=f20e127]
+    - generic [ref=f20e137]:
+      - navigation "Side Navigation" [ref=f20e146]:
+        - generic [ref=f20e147]: AI 에이전트
+        - tree [ref=f20e148]:
+          - listitem [ref=f20e149]:
+            - link "시작 가이드" [ref=f20e150] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/ai-agents#605511093
+          - listitem [ref=f20e151]:
+            - generic [ref=f20e152] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e153]
+              - generic [ref=f20e156]: 들어가며
+            - group [ref=f20e157]:
+              - listitem [ref=f20e158]:
+                - link "개요" [ref=f20e159] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/think/topics/ai-agents#7281535
+              - listitem [ref=f20e160]:
+                - link "AI 에이전트와 AI 어시스턴트 비교" [ref=f20e161] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/think/topics/ai-agents-vs-ai-assistants#7281536
+              - listitem [ref=f20e162]:
+                - generic [ref=f20e163] [cursor=pointer]:
+                  - generic "Expand Section Title" [ref=f20e164]
+                  - generic [ref=f20e167]: 에이전틱 AI
+              - listitem [ref=f20e168]:
+                - link "에이전트 AI와 생성형 AI 비교" [ref=f20e169] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/think/topics/agentic-ai-vs-generative-ai#7281538
+              - listitem [ref=f20e170]:
+                - generic [ref=f20e171] [cursor=pointer]:
+                  - generic "Expand Section Title" [ref=f20e172]
+                  - generic [ref=f20e175]: AI 에이전트 개발
+              - listitem [ref=f20e176]:
+                - link "AI 에이전트의 진화" [ref=f20e177] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/think/topics/evolution-of-ai-agents#7281540
+              - listitem [ref=f20e178]:
+                - generic [ref=f20e179] [cursor=pointer]:
+                  - generic "Expand Section Title" [ref=f20e180]
+                  - generic [ref=f20e183]: AI 에이전트의 유형
+          - listitem [ref=f20e184]:
+            - generic [ref=f20e185] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e186]
+              - generic [ref=f20e189]: 구성 요소
+          - listitem [ref=f20e190]:
+            - generic [ref=f20e191] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e192]
+              - generic [ref=f20e195]: 아키텍처
+          - listitem [ref=f20e196]:
+            - generic [ref=f20e197] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e198]
+              - generic [ref=f20e201]: 프로토콜
+          - listitem [ref=f20e202]:
+            - generic [ref=f20e203] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e204]
+              - generic [ref=f20e207]: 라이프사이클 및 운영
+          - listitem [ref=f20e208]:
+            - generic [ref=f20e209] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e210]
+              - generic [ref=f20e213]: 다중 에이전트 시스템
+          - listitem [ref=f20e214]:
+            - generic [ref=f20e215] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e216]
+              - generic [ref=f20e219]: 프레임워크
+          - listitem [ref=f20e220]:
+            - generic [ref=f20e221] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e222]
+              - generic [ref=f20e225]: 거버넌스
+          - listitem [ref=f20e226]:
+            - generic [ref=f20e227] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e228]
+              - generic [ref=f20e231]: 에이전틱 RAG
+          - listitem [ref=f20e232]:
+            - generic [ref=f20e233] [cursor=pointer]:
+              - generic "Expand Section Title" [ref=f20e234]
+              - generic [ref=f20e237]: 사용 사례 및 애플리케이션
+      - generic [ref=f20e239]:
+        - generic [ref=f20e241]:
+          - text: By
+          - link "Anna Gutowska" [ref=f20e242] [cursor=pointer]:
+            - /url: https://www.ibm.com/think/author/anna-gutowska
+        - heading "AI 에이전트란 무엇인가요?" [level=2] [ref=f20e244]
+        - paragraph [ref=f20e247]:
+          - link "인공 지능(AI)" [ref=f20e248] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/topics/artificial-intelligence
+          - text: 에이전트는 가용 도구를 사용해서
+          - link "워크플로" [ref=f20e249] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/topics/agentic-workflows
+          - text: 를 설계하고 작업을 자동으로 수행하는 시스템입니다.
+        - generic [ref=f20e251]:
+          - paragraph [ref=f20e252]: AI 에이전트는 자연어 처리 외에도 의사 결정, 문제 해결, 외부 환경과의 상호 작용, 작업 실행 등 다양한 기능을 포괄할 수 있습니다.
+          - paragraph [ref=f20e253]: AI 에이전트는 소프트웨어 설계, IT 자동화, 코드 생성, 대화형 어시스턴트에 이르는 엔터프라이즈 애플리케이션에서 복잡한 작업을 해결합니다. 이는 대규모 언어 모델(LLM)의 고급 자연어 처리 기술을 사용하여 사용자 입력을 단계별로 이해하고 응답하며 외부 도구를 호출할 시점을 결정합니다.
+        - generic [ref=f20e255]:
+          - generic:
+            - button [ref=f20e258] [cursor=pointer]:
+              - img "What are AI Agents?" [ref=f20e261]
+            - generic [ref=f20e270]: What are AI Agents? (12:28 min)
+        - heading "AI 에이전트 작동 방식" [level=2] [ref=f20e272]
+        - generic [ref=f20e274]:
+          - paragraph [ref=f20e275]:
+            - text: AI 에이전트의 핵심은
+            - link "대규모 언어 모델(LLM)" [ref=f20e276] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/large-language-models
+            - text: 입니다. 이러한 이유로 AI 에이전트는 종종 LLM 에이전트라고 불립니다.
+            - link "IBM Granite 모델" [ref=f20e277] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/granite
+            - text: 과 같은 기존 LLM은 학습에 사용된 데이터를 기반으로 응답을 생성하며 지식과 추론의 한계에 제약을 받습니다. 반면 에이전트 기술은 백엔드에서
+            - link "툴 호출" [ref=f20e278] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/tool-calling
+            - text: 을 사용하여 최신 정보를 얻고, 워크플로를 최적화하며, 복잡한 목표를 달성하기 위해 자율적으로 하위 작업을 생성합니다.
+          - paragraph [ref=f20e279]:
+            - text: 이 과정에서 자율적인 에이전트는 시간이 지남에 따라 사용자의 기대에 적응하는 방법을 학습합니다. 에이전트는 과거 상호 작용을
+            - link "메모리" [ref=f20e280] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/ai-agent-memory
+            - text: 에 저장하고 향후 조치를 계획하는 능력을 이용해 개인화된 경험과 종합적인 대응을 제공합니다.
+            - superscript [ref=f20e281]: "1"
+            - text: 이 도구의 호출은 사람의 개입 없이 이루어질 수 있으며 이러한 AI 시스템의 실제 적용 가능성을 넓힙니다. 이 세 단계 또는
+            - link "에이전트 구성 요소" [ref=f20e282] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/components-of-ai-agents
+            - text: 는 에이전트가 작동하는 방식을 다음과 같이 정의합니다.
+        - heading "목표 초기화 및 계획 수립" [level=3] [ref=f20e284]
+        - generic [ref=f20e286]:
+          - paragraph [ref=f20e287]:
+            - text: AI 에이전트는 의사 결정 과정에서 자율적이지만 인간이 정의한 목표와 사전 정의된 규칙이 필요합니다.
+            - superscript [ref=f20e288]: "2"
+            - text: 자율 에이전트 행동에 영향을 미치는 세 가지 주요 요인은 다음과 같습니다.
+          - list [ref=f20e289]:
+            - listitem [ref=f20e290]:
+              - text: –
+              - link "에이전틱 AI" [ref=f20e291] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/think/topics/agentic-ai
+              - text: 시스템을 설계하고 교육하는 개발자 팀.
+            - listitem [ref=f20e292]: – 에이전트를 배포하고 사용자에게 에이전트에 대한 액세스 권한을 제공하는 팀.
+            - listitem [ref=f20e293]: – AI 에이전트에 달성해야 할 특정한 목표를 제공하고 사용할 수 있는 도구를 설정하는 사용자
+          - paragraph [ref=f20e294]:
+            - text: 사용자의 목표와 에이전트가 사용할 수 있는 툴이 주어지면 AI 에이전트는 작업 분해를 수행하여 성능을 개선합니다.
+            - superscript [ref=f20e295]: "3"
+            - text: 기본적으로 에이전트는 복잡한 목표를 달성하기 위해 특정 작업 및 하위 작업에 대한 계획을 수립합니다.
+          - paragraph [ref=f20e296]: 간단한 작업의 경우 계획 단계가 꼭 필요하지는 않습니다. 대신, 에이전트는 다음 단계를 계획하지 않고도 응답을 반복적으로 반영하고 개선할 수 있습니다.
+        - heading "사용 가능한 도구를 이용한 추론" [level=3] [ref=f20e298]
+        - generic [ref=f20e300]:
+          - paragraph [ref=f20e301]: AI 에이전트는 자신이 인식한 정보를 기반으로 행동합니다. 그러나 복잡한 목표 안에 있는 모든 하위 작업을 처리하는 데 필요한 완전한 지식이 부족한 경우가 많습니다. 그래서 이 격차를 해소하기 위해 외부 데이터 세트, 웹 검색, API는 물론 다른 에이전트까지 동원합니다.
+          - paragraph [ref=f20e302]:
+            - text: 누락된 정보가 수집되면 에이전트는 지식 기반을 업데이트하고
+            - link "에이전틱 추론" [ref=f20e303] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/agentic-reasoning
+            - text: 에 돌입합니다. 이 과정에서 실행 계획을 계속 재평가하고 자체 수정하여, 더욱 철저하게 정보에 입각한 적응형 의사 결정을 내릴 수 있습니다.
+          - paragraph [ref=f20e304]: 이 과정을 설명하기 위해, 사용자가 휴가를 계획하는 상황을 상상해 보겠습니다. 사용자가 AI 에이전트에게 내년에 그리스에서 서핑을 하기에 가장 좋은 날씨가 될 것 같은 주를 예측해 달라고 요청합니다.
+          - paragraph [ref=f20e305]: 에이전트의 핵심인 LLM 모델이 날씨 패턴에 특화되어 있지 않으므로, 에이전트는 내부 지식에만 의존할 수 없습니다. 그래서 지난 몇 년간의 그리스 일일 일기 예보로 구성된 외부 데이터베이스에서 정보를 수집합니다.
+          - paragraph [ref=f20e306]: 이 새로운 정보를 얻었음에도 불구하고 에이전트는 여전히 서핑을 위한 최적의 기상 조건을 결정할 수 없으므로 다음 하위 작업이 생성됩니다. 이 하위 작업의 경우 에이전트는 서핑을 전문으로 하는 외부 에이전트와 통신합니다. 이를 통해 에이전트가 만조와 비가 거의 내리지 않는 화창한 날씨가 최상의 서핑 조건을 제공한다는 사실을 알게 되었다고 가정해 보겠습니다.
+          - paragraph [ref=f20e307]:
+            - text: 이제 에이전트는 툴에서 학습한 정보를 결합하여 패턴을 식별할 수 있습니다. 내년 그리스의 어느 주에 만조가 있고 화창한 날씨가 있으며 비가 올 확률이 낮을지 예측할 수 있습니다. 그런 다음 이러한 결과가 사용자에게 제공됩니다. 이러한 툴 간의 정보 공유를 통해 AI 에이전트는 기존 AI 모델보다 더 범용적으로 사용할 수 있습니다.
+            - superscript [ref=f20e308]: "3"
+        - heading "학습과 성찰" [level=3] [ref=f20e310]
+        - generic [ref=f20e312]:
+          - paragraph [ref=f20e313]: AI 에이전트는 다른 AI 에이전트 및 HITL(Human-in-the-Loop)과 같은 피드백 메커니즘을 사용하여 응답의 정확도를 높입니다. 이 과정을 자세히 살펴보기 위해 이전 서핑 예시로 돌아가 보겠습니다. 에이전트가 사용자에 대한 응답을 형성한 후 에이전트는 사용자의 피드백과 함께 학습된 정보를 저장하여 성능을 개선하고 향후 목표를 위해 사용자의 선호도에 맞게 조정합니다.
+          - paragraph [ref=f20e314]:
+            - text: 목표 달성을 위해 다른 에이전트를 활용했다면 이들의 피드백도 사용할 수 있습니다. 다중 에이전트 피드백을 사용하면 인간 사용자가 지시를 내리는 데 드는 시간을 최소화하는 데 특히 유용합니다. 그러나 사용자는 의도한 목표에 부합하도록 결과를 조정하기 위해 에이전트의 작업 및 내부 추론 전반에 걸쳐 피드백을 제공할 수 있습니다.
+            - superscript [ref=f20e315]: "2"
+          - paragraph [ref=f20e316]:
+            - text: 피드백 메커니즘은 AI 에이전트의 추론과 정확성을 향상하며, 이를 일반적으로 반복적 개선이라고 합니다.
+            - superscript [ref=f20e317]: "3"
+            - text: 동일한 실수를 반복하지 않기 위해 AI 에이전트는 이전 장애물의 솔루션에 대한 데이터를 지식 기반에 저장할 수도 있습니다.
+        - generic [ref=f20e323]:
+          - generic [ref=f20e324]:
+            - heading "전문가가 전하는 최신 AI 트렌드" [level=2] [ref=f20e325]
+            - paragraph [ref=f20e327]:
+              - text: 가장 중요하고 흥미로운 AI 뉴스에 대한 선별된 인사이트를 확인하세요. 주간 Think 뉴스레터를 구독하세요.
+              - link "IBM 개인정보 보호정책" [ref=f20e328] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/privacy
+              - text: 을 참조하세요.
+          - generic [ref=f20e331]:
+            - generic [ref=f20e334]:
+              - generic [ref=f20e335]: 성 *
+              - textbox "성 *" [ref=f20e336]
+            - generic [ref=f20e339]:
+              - generic [ref=f20e340]: 이름 *
+              - textbox "이름 *" [ref=f20e341]
+            - generic [ref=f20e344]:
+              - generic [ref=f20e345]: 비즈니스 이메일 *
+              - textbox "비즈니스 이메일 *" [ref=f20e346]
+            - generic [ref=f20e347]: "* 모든 필드 입력 필수"
+            - generic [ref=f20e355]:
+              - text: 구독한 뉴스레터는 영어로 제공되며, 모든 뉴스레터에는 구독 취소 링크가 있습니다. 자세한 정보는
+              - link "IBM 개인정보 보호정책을" [ref=f20e356] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/privacy
+              - text: 참조하세요.
+            - button "제출" [disabled] [ref=f20e359]
+        - heading "에이전틱 AI 챗봇과 비에이전틱 AI 챗봇 비교" [level=2] [ref=f20e361]
+        - generic [ref=f20e363]:
+          - paragraph [ref=f20e364]:
+            - link "AI 챗봇" [ref=f20e365] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/chatbots
+            - text: 은
+            - link "자연어 처리(NLP)" [ref=f20e366] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/natural-language-processing
+            - text: 와 같은
+            - link "대화형 AI" [ref=f20e367] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/conversational-ai
+            - text: 기술을 사용하여 사용자 질문을 이해하고 이에 대한 응답을 자동화합니다. 이러한 챗봇이 하나의 양식이라면, 에이전시는 기술 프레임워크입니다.
+          - paragraph [ref=f20e368]: 비에이전틱 AI 챗봇은 사용 가능한 툴, 메모리 또는 추론이 없는 챗봇으로, 단기적인 목표를 달성할 수 있을 뿐 앞으로의 계획을 세울 수는 없습니다. 아시다시피 비에이전틱 챗봇은 사용자가 계속 내용을 입력해야 답변을 내놓을 수 있습니다.
+          - paragraph [ref=f20e369]: 사용자 기대치에 부합할 가능성이 가장 높은 일반적인 프롬프트에 대한 응답을 생성할 수 있지만 사용자 및 사용자 데이터에 고유한 질문에 대해서는 성능이 떨어집니다. 이러한 챗봇은 메모리를 보유하지 않기 때문에 응답이 만족스럽지 않을 경우 실수로부터 학습할 수 없습니다.
+          - paragraph [ref=f20e370]: 반면, 에이전틱 AI 챗봇은 시간이 지남에 따라 사용자의 기대에 적응하는 방법을 학습하여 보다 개인화된 경험과 포괄적인 응답을 제공합니다. 사람의 개입 없이도 하위 작업을 생성하고 다양한 계획을 고려하여 복잡한 작업을 완료할 수 있습니다. 이러한 계획은 필요에 따라 스스로 수정하고 업데이트할 수도 있습니다. 에이전틱 AI 챗봇은 비에이전틱 챗봇과 달리 툴을 평가하고 사용 가능한 리소스를 사용하여 정보 격차를 메웁니다.
+        - generic [ref=f20e378]:
+          - generic [ref=f20e379]: AI 아카데미
+          - button [ref=f20e385] [cursor=pointer]:
+            - img "AI Academy 2024 Teaser Trailer" [ref=f20e388]
+          - heading "AI 전문가 되기" [level=3] [ref=f20e397]
+          - paragraph [ref=f20e400]: 비즈니스 성장을 주도하는 AI 투자의 우선순위를 정할 수 있는 지식을 확보하세요. 지금 바로 무료 AI 아카데미를 시작하고 조직에서 AI의 미래를 주도하세요.
+          - link [ref=f20e402] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/videos/ai-academy
+            - link [ref=f20e404]:
+              - /url: https://www.ibm.com/kr-ko/think/videos/ai-academy
+        - heading "추론 패러다임" [level=2] [ref=f20e414]
+        - paragraph [ref=f20e417]: AI 에이전트를 구축하기 위한 하나의 표준 아키텍처는 없습니다. 다단계 문제를 해결하기 위한 여러 패러다임이 존재합니다.
+        - heading "ReAct(추론 및 행동)" [level=3] [ref=f20e419]
+        - generic [ref=f20e421]:
+          - paragraph [ref=f20e422]:
+            - link "ReAct 패러다임" [ref=f20e423] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/react-agent
+            - text: 을 사용하면 상담원에게 각 조치를 취한 후, 그리고 각 툴 응답을 통해 '생각'하고 계획하여 다음에 사용할 도구를 결정하도록 지시할 수 있습니다. 이러한 Think-Act-Observe 루프는 문제를 단계별로 해결하고 응답을 반복적으로 개선하는 데 사용됩니다.
+          - paragraph [ref=f20e424]:
+            - text: 프롬프트 구조를 통해 에이전트에게 천천히 추론하고 각 '생각'을 표시하도록 지시할 수 있습니다.
+            - superscript [ref=f20e425]: "4"
+            - text: 에이전트의 언어적 추론을 통해 응답이 어떻게 형성되는지에 대한 인사이트를 얻을 수 있습니다. 이 프레임워크에서 에이전트는 새로운 추론으로 컨텍스트를 지속적으로 업데이트합니다. 이 접근 방식은
+            - link "일련의 사고 자극" [ref=f20e426] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/chain-of-thoughts
+            - text: 의 한 형태로 해석될 수 있습니다.
+        - heading "ReWOO(관찰 없이 추론하기)" [level=3] [ref=f20e428]
+        - generic [ref=f20e430]:
+          - paragraph [ref=f20e431]: ReWOO 방법은 ReAct와 달리 행동 계획을 위해 도구 출력에 대한 의존하지 않습니다. 대신 에이전트는 미리 계획을 세웁니다. 사용자로부터 초기 프롬프트를 받을 때 사용할 도구를 예상하여 중복 도구 사용을 방지합니다. 이 접근 방식은 사용자가 계획을 실행하기 전에 확인할 수 있기 때문에 인간 중심의 관점에서 바람직합니다.
+          - paragraph [ref=f20e432]:
+            - text: ReWOO 워크플로는 세 가지 모듈로 구성되어 있습니다. 계획 모듈에서 에이전트는 사용자의 프롬프트에 따라 다음 단계를 예상합니다. 다음 단계에서는 이러한 도구를 호출하여 생성된 아웃풋을 수집합니다. 마지막으로 에이전트는 초기 계획과 툴 아웃풋을 페어링하여 응답을 공식화합니다. 이렇게 미리 계획하면 토큰 사용량과 계산 복잡성을 크게 줄일 수 있을 뿐만 아니라 중간 툴 실패로 인한 영향도 줄일 수 있습니다.
+            - superscript [ref=f20e433]: "5"
+        - heading "AI 에이전트의 유형" [level=2] [ref=f20e435]
+        - paragraph [ref=f20e438]:
+          - text: AI 에이전트는 다양한 수준의 기능을 갖추도록 개발할 수 있습니다. 불필요한 계산상의 복잡성을 제한하기 위한 간단한 목표에는 간단한 에이전트가 선호될 것입니다. 가장 간단한 것부터 고급까지 5가지
+          - link "에이전트 유형" [ref=f20e439] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/topics/ai-agent-types
+          - text: 이 있습니다.
+        - heading "1. 단순 반사 에이전트" [level=3] [ref=f20e441]
+        - generic [ref=f20e443]:
+          - paragraph [ref=f20e444]:
+            - text: 단순 반사 에이전트는
+            - link "인식" [ref=f20e445] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/ai-agent-perception
+            - text: 에 따라 행동을 취하는 가장 간단한 에이전트 형태입니다. 이 에이전트는 메모리를 보유하지 않으며 정보가 누락된 경우 다른 에이전트와 상호 작용하지도 않습니다. 이 에이전트는 소위 반사 신경 또는 규칙이라고 불리는 일련의 규칙에 따라 기능합니다. 이 행동의 의미는, 에이전트가 충족되는 특정 조건에 해당하는 작업을 수행하도록 사전 프로그래밍되어 있다는 것입니다.
+          - paragraph [ref=f20e446]:
+            - text: 에이전트가 준비되지 않은 상황에 직면하면 적절하게 대응할 수 없습니다. 에이전트는 완전히 관찰 가능한 환경에서 효과적이며 필요한 모든 정보에 대한 액세스 권한을 부여합니다.
+            - superscript [ref=f20e447]: "6"
+          - paragraph [ref=f20e448]:
+            - strong [ref=f20e449]: 예
+            - text: ": 오후 8시가 되면 난방이 켜집니다. 예를 들어 온도 조절기가 매일 밤 정해진 시간에 난방 시스템을 켭니다."
+        - generic [ref=f20e451]:
+          - img "단순 반사 에이전트 다이어그램 일러스트" [ref=f20e452]
+          - generic [ref=f20e453]: 단순 반사 에이전트 다이어그램
+        - heading "2. 모델 기반 반사 에이전트" [level=3] [ref=f20e455]
+        - generic [ref=f20e457]:
+          - paragraph [ref=f20e458]: 모델 기반 반사 작용 에이전트는 현재 인식과 기억을 모두 사용하여 세계에 대한 내부 모델을 유지합니다. 에이전트가 계속해서 새로운 정보를 받으면 모델이 업데이트됩니다. 에이전트의 행동은 모델, 반사 신경, 이전의 규율 및 현재 상태에 따라 다릅니다.
+          - paragraph [ref=f20e459]:
+            - text: 이러한 에이전트는 단순한 반사 에이전트와 달리 메모리에 정보를 저장할 수 있으며 부분적으로 관찰 가능하고 변화하는 환경에서 작동할 수 있습니다. 그러나 이들은 여전히 이들의 규칙 세트에 의해 제한을 받습니다.
+            - superscript [ref=f20e460]: "6"
+          - paragraph [ref=f20e461]:
+            - strong [ref=f20e462]: 예
+            - text: ": 로봇 진공 청소기. 더러운 방을 청소할 때 가구와 같은 장애물을 감지하고 그 주변을 조정합니다. 또한 로봇은 이미 청소한 영역의 모델을 저장하여 반복되는 청소 루프에 갇히지 않도록 합니다."
+        - generic [ref=f20e464]:
+          - img "모델 기반 반사 에이전트 다이어그램 일러스트" [ref=f20e465]
+          - generic [ref=f20e466]: 모델 기반 반사 에이전트 다이어그램
+        - heading "3. 목표 기반 에이전트" [level=3] [ref=f20e468]
+        - generic [ref=f20e470]:
+          - paragraph [ref=f20e471]:
+            - text: 목표 기반 에이전트는 해당 환경의 내부 모델과 목표 또는 목표 집합을 가지고 있습니다. 이러한 에이전트는 목표에 도달하는 작업 시퀀스를 검색하고 이러한 작업을 계획한 후 실행에 옮깁니다. 이러한 검색 및 계획은 단순 모델 기반 반사 에이전트와 비교할 때 그 효과를 향상시킵니다.
+            - superscript [ref=f20e472]: "7"
+          - paragraph [ref=f20e473]:
+            - strong [ref=f20e474]: 예
+            - text: ": 목적지까지 가장 빠른 경로를 추천하는 내비게이션 시스템. 이 모델은 목적지 또는 목표에 도달하는 다양한 경로를 고려합니다. 이 예에서 에이전트의 조건-행동 규칙은 더 빠른 경로가 발견되면 에이전트가 그 경로를 대신 추천하도록 명시합니다."
+        - generic [ref=f20e476]:
+          - img "목표 기반 에이전트 다이어그램 일러스트" [ref=f20e477]
+          - generic [ref=f20e478]: 목표 기반 에이전트 다이어그램
+        - heading "4. 유용성 기반 에이전트" [level=3] [ref=f20e480]
+        - generic [ref=f20e482]:
+          - paragraph [ref=f20e483]: 유틸리티 기반 에이전트는 목표에 도달하는 일련의 작업을 선택하고 효용 또는 보상을 극대화합니다. 효용은 유틸리티 함수를 통해 계산됩니다. 이 함수는 일련의 고정 기준에 따라 각 시나리오에 작업의 유용성 또는 에이전트를 얼마나 '행복하게' 만드는지 측정하는 지표인 유틸리티 값을 할당합니다.
+          - paragraph [ref=f20e484]:
+            - text: 기준에는 목표에 대한 진행 상황, 시간 요구 사항 또는 계산 복잡성과 같은 요소가 포함될 수 있습니다. 그런 다음 에이전트는 예상되는 효용을 극대화하는 작업을 선택합니다. 따라서 이러한 에이전트는 여러 시나리오가 원하는 목표를 달성하고 최적의 시나리오를 선택해야 하는 경우에 유용합니다.
+            - superscript [ref=f20e485]: "7"
+          - paragraph [ref=f20e486]:
+            - strong [ref=f20e487]: 예
+            - text: ": 예: 연비를 최적화하고 교통 체증 시간과 통행료 비용을 최소화하는 목적지까지의 경로를 추천하는 내비게이션 시스템. 이 에이전트는 가장 유리한 경로를 선택하기 위해 이 기준 집합을 통해 유용성을 측정합니다."
+        - generic [ref=f20e489]:
+          - img "유틸리티 기반 에이전트 다이어그램 일러스트" [ref=f20e490]
+          - generic [ref=f20e491]: 유틸리티 기반 에이전트 다이어그램
+        - heading "5. 학습 에이전트" [level=3] [ref=f20e493]
+        - generic [ref=f20e495]:
+          - paragraph [ref=f20e496]:
+            - text: 학습 에이전트는 다른 에이전트 유형과 동일한 기능을 갖지만 학습 능력이 독특합니다. 초기 지식 기반에 새로운 경험이 추가되며 이는 자율적으로 이루어집니다. 이러한 학습을 통해 에이전트가 낯선 환경에서 작동할 수 있는 능력이 향상됩니다. 학습 에이전트는 유용성이나 목표를 기반으로 추론할 수 있으며 다음과 같은 네 가지 주요 요소로 구성됩니다.
+            - superscript [ref=f20e497]: "7"
+          - list [ref=f20e498]:
+            - listitem [ref=f20e499]:
+              - text: –
+              - strong [ref=f20e500]: "학습:"
+              - text: 계율과 센서를 통해 환경으로부터 학습하여 에이전트의 지식을 향상시키는 단계입니다.
+            - listitem [ref=f20e501]:
+              - text: –
+              - strong [ref=f20e502]: "비판:"
+              - text: 에이전트에게 응답 품질이 성능 표준을 충족하는지 여부에 대한 피드백을 제공하는 요소입니다.
+            - listitem [ref=f20e503]:
+              - text: –
+              - strong [ref=f20e504]: "성과:"
+              - text: 이 요소는 학습 시 행동을 선택하는 역할을 합니다.
+            - listitem [ref=f20e505]:
+              - text: –
+              - strong [ref=f20e506]: "문제 생성기:"
+              - text: 이는 취해야 할 조치에 대한 다양한 제안을 생성하는 모듈입니다.
+          - paragraph [ref=f20e507]:
+            - strong [ref=f20e508]: 예
+            - text: ": 전자 상거래 사이트에서 개인화된 추천. 이러한 에이전트는 사용자의 활동과 선호 사항을 메모리에서 추적합니다. 이 정보는 사용자에게 특정 제품과 서비스를 추천하는 데 사용됩니다. 이 주기는 새로운 권장 사항이 만들어질 때마다 반복됩니다. 사용자의 활동은 학습 목적으로 지속적으로 저장됩니다. 이를 통해 에이전트의 정확도는 시간이 지남에 따라 향상됩니다."
+        - generic [ref=f20e510]:
+          - img "학습 에이전트 다이어그램" [ref=f20e511]
+          - generic [ref=f20e512]: 학습 에이전트 다이어그램
+        - heading "AI 에이전트 사용 사례" [level=3] [ref=f20e514]
+        - generic [ref=f20e521]:
+          - heading "고객 경험" [level=4] [ref=f20e522]
+          - paragraph [ref=f20e525]:
+            - text: AI 에이전트는 웹사이트와 앱에 통합되어 가상 어시스턴트 역할을 하고 정신 건강 지원을 제공하고 인터뷰 및 기타 관련 작업을 시뮬레이션함으로써 고객 경험을 향상할 수 있습니다.
+            - superscript [ref=f20e526]: "8"
+            - text: 사용자 구현을 위한 노코드 템플릿이 많이 있으므로 이러한 AI 에이전트를 훨씬 더 쉽게 만들 수 있습니다.
+            - superscript
+        - generic [ref=f20e533]:
+          - heading "의료" [level=4] [ref=f20e534]
+          - paragraph [ref=f20e537]:
+            - text: AI 에이전트는 다양한 실제 의료 애플리케이션에 사용할 수 있습니다.
+            - link "다중 에이전트 시스템" [ref=f20e538] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/multiagent-system
+            - text: 은 이러한 환경에서 문제를 해결하는 데 유용할 수 있습니다. 이러한 시스템은 의료 전문가가 응급실 환자를 위한 치료 계획부터 약물 처리 과정 관리까지 더 시급한 작업에 집중할 수 있도록 시간과 노력을 덜어줍니다.
+            - superscript [ref=f20e539]: "9"
+        - generic [ref=f20e546]:
+          - heading "긴급 대응" [level=4] [ref=f20e547]
+          - paragraph [ref=f20e550]:
+            - text: 자연재해가 발생하면 AI 에이전트는
+            - link "딥 러닝" [ref=f20e551] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/deep-learning
+            - text: 알고리즘을 사용하여 구조가 필요한 소셜 미디어 사이트의 사용자 정보를 검색할 수 있습니다. 이러한 사용자의 위치를 매핑하면 구조 서비스가 더 짧은 시간에 더 많은 사람을 구조하는 데 도움이 될 수 있습니다. 이처럼 AI 에이전트는 일상적이고 반복적인 작업과 생명을 구하는 상황 모두에서 인간의 삶에 큰 도움을 줄 수 있습니다.
+            - superscript [ref=f20e552]: "10"
+        - generic [ref=f20e559]:
+          - heading "재무 및 공급망" [level=4] [ref=f20e560]
+          - paragraph [ref=f20e563]:
+            - text: 에이전트는 실시간 재무 데이터를 분석하고, 미래 시장 동향을 예측하고,
+            - link "공급망 관리" [ref=f20e564] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/supply-chain-management
+            - text: 를 최적화하도록 설계될 수 있습니다. 자율 AI 에이전트에는 맞춤 설정 기능이 있어, 사용자의 고유한 데이터에 대한 개인화된 아웃풋을 제공합니다. 재무 데이터를 다루는 경우, 데이터 프라이버시를 보안 조치를 취하는 것이 중요합니다.
+        - heading "AI 에이전트의 이점" [level=2] [ref=f20e566]
+        - heading "작업 자동화" [level=3] [ref=f20e568]
+        - paragraph [ref=f20e571]:
+          - link "생성형 AI" [ref=f20e572] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/topics/generative-ai
+          - text: 와
+          - link "머신 러닝" [ref=f20e573] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/topics/machine-learning
+          - text: 이 지속적으로 발전하면서 AI를 통한 워크플로 최적화 또는
+          - link "지능형 자동화" [ref=f20e574] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/topics/intelligent-automation
+          - text: 에 대한 관심이 높아지고 있습니다. AI 에이전트는 인적 자원이 필요한 복잡한 작업을 자동화할 수 있는 AI 툴입니다. 이렇게 변화가 찾아오면 저렴하고 신속하게 대규모로 목표를 달성할 수 있습니다. 이러한 발전은 결국 인간 상담원이 AI 어시스턴트에게 작업을 생성하고 탐색하기 위해 방향을 제시할 필요가 없다는 것을 의미합니다.
+        - heading "성능 향상" [level=3] [ref=f20e576]
+        - generic [ref=f20e578]:
+          - paragraph [ref=f20e579]:
+            - text: 다중 에이전트 프레임워크는 단일 에이전트보다 성능이 우수한 경향이 있습니다.
+            - superscript [ref=f20e580]: "11"
+            - text: 이는 에이전트가 사용할 수 있는 행동 계획이 많을수록 더 많은 학습과 성찰이 이루어지기 때문입니다.
+          - paragraph [ref=f20e581]: 관련 분야를 전문으로 하는 다른 AI 에이전트의 지식과 피드백을 통합하는 AI 에이전트는 정보 종합에 유용할 수 있습니다. AI 에이전트의 이러한 백엔드 협업과 정보 격차를 메우는 능력은 에이전트 프레임워크에 고유한 것으로, 강력한 툴이자 인공 지능의 의미 있는 발전입니다.
+        - heading "응답 품질" [level=3] [ref=f20e583]
+        - paragraph [ref=f20e586]:
+          - text: AI 에이전트는 기존 AI 모델보다 더 포괄적이고 정확하며 개인화된 응답을 사용자에게 제공합니다. 이 적응성이 우리에게 중요한 것은, 보통 응답 품질이 높을수록 고객 경험이 향상되기 때문입니다. 앞서 설명한 것처럼 이 기능이 실현될 수 있는 것은, 다른 에이전트와 정보를 교환하고 외부 도구를 통해 메모리 스트림을 업데이트하기 때문입니다. 이러한 행동은 자체적으로 이루어지며 사전 프로그래밍되지 않습니다.
+          - superscript [ref=f20e587]: "12"
+        - heading "위험 및 제한 사항" [level=2] [ref=f20e589]
+        - heading "다중 에이전트 종속성" [level=3] [ref=f20e591]
+        - paragraph [ref=f20e594]:
+          - text: 특정 복잡한 작업에는 여러 AI 에이전트의 지식이 필요합니다.이러한 다중 에이전트 프레임워크의
+          - link "오케스트레이션" [ref=f20e595] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/topics/ai-agent-orchestration
+          - text: 에는 오작동의 위험이 따릅니다.동일한
+          - link "파운데이션 모델" [ref=f20e596] [cursor=pointer]:
+            - /url: https://research.ibm.com/blog/what-are-foundation-models
+          - text: 을 기반으로 구축된
+          - link "다중 에이전트 시스템" [ref=f20e597] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/topics/multiagent-system
+          - text: 에는 공통적인 문제가 발생할 수 있습니다. 이러한 취약점은 관련된 모든 에이전트의 시스템 전체에 장애를 일으키거나 악의적인 공격에 취약성을 노출시킬 수 있습니다.
+          - superscript [ref=f20e598]: "13"
+          - text: 이는 파운데이션 모델을 구축하는 데 있어
+          - link "데이터 거버넌스" [ref=f20e599] [cursor=pointer]:
+            - /url: https://www.ibm.com/kr-ko/think/topics/data-governance
+          - text: 와 철저한 교육 및 테스트 프로세스의 중요성을 강조합니다.
+        - heading "무한 피드백 루프" [level=3] [ref=f20e601]
+        - paragraph [ref=f20e604]:
+          - text: AI 에이전트가 인간 사용자에게 선사하는 편리한 자동 추론에는 위험도 따릅니다. 종합적인 계획을 수립하거나 결과를 반영할 수 없는 에이전트는 동일한 도구를 반복적으로 호출하여 무한 피드백 루프를 호출할 수 있습니다. 이러한 중복을 방지하기 위해 실시간 인간 모니터링이 어느 정도 사용될 수 있습니다.
+          - superscript [ref=f20e605]: "13"
+        - heading "계산 복잡성" [level=3] [ref=f20e607]
+        - paragraph [ref=f20e610]:
+          - text: AI 에이전트를 처음부터 구축하는 것은 시간이 많이 걸리고 컴퓨팅 비용도 많이 들 수 있습니다. 고성능 에이전트를 교육하는 데 필요한 리소스는 방대할 수 있습니다. 또한 작업의 복잡성에 따라 에이전트가 작업을 완료하는 데 며칠이 걸릴 수 있습니다.
+          - superscript [ref=f20e611]: "12"
+        - heading "데이터 개인정보 보호" [level=3] [ref=f20e613]
+        - generic [ref=f20e615]:
+          - paragraph [ref=f20e616]:
+            - text: 관리가 잘못되면 AI 에이전트와 비즈니스 프로세스, 고객 관리 시스템 통합이 심각한 보안 문제로 이어질 수 있습니다. 예를 들어 AI 에이전트가 소프트웨어 개발 프로세스를 주도하고, 코딩 코파일럿을 다음 단계로 끌어올리거나, 고객의 가격을 결정한다고 상상해 봅시다.
+            - link "에이전트 AI" [ref=f20e617] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/think/topics/agentic-ai
+            - text: 는 실험적이고 예측할 수 없는 행동을 종종 하기에, 이러한 시나리오는 해로운 결말을 불러올 수 있습니다.
+          - paragraph [ref=f20e618]: 따라서 IBM, Microsoft, OpenAI와 같은 AI 기업이 반드시 선제적 대응 체계를 유지해야 합니다. 이들 기업은 민감한 직원 및 고객 데이터가 안전하게 저장되도록 광범위한 보안 프로토콜을 구현해야 합니다. 위험을 최소화하고 빠르게 발전하는 기술을 계속 신뢰하기 위해서는 책임감 있는 배포 관행이 중요합니다.
+        - heading "모범 사례" [level=2] [ref=f20e620]
+        - heading "활동 로그" [level=3] [ref=f20e622]
+        - paragraph [ref=f20e625]:
+          - text: 다중 에이전트 종속성 문제를 해결하기 위해 개발자는 사용자에게 에이전트 작업 로그에 대한 액세스 권한을 제공할 수 있습니다.
+          - superscript [ref=f20e626]: "14"
+          - text: 작업에는 외부 도구 사용이 포함될 수 있으며 목표 달성에 사용되는 외부 에이전트에 대한 설명을 제공합니다. 이러한 투명성은 사용자에게 반복적인 의사 결정 프로세스에 대한 통찰력을 부여하고 오류를 발견할 수 있는 기회를 제공하며 신뢰를 구축합니다.
+        - heading "중단" [level=3] [ref=f20e628]
+        - generic [ref=f20e630]:
+          - paragraph [ref=f20e631]: 자율 AI 에이전트가 지나치게 오랜 시간 동안 실행되지 않도록 하는 것이 좋습니다. 특히 의도하지 않은 무한 피드백 루프가 발생하거나 특정 툴에 대한 액세스가 변경되거나 설계 결함으로 인한 오작동이 발생할 경우 더욱 그렇습니다. 이 목표를 달성하는 한 가지 방법은 중단 가능성을 구현하는 것입니다.
+          - paragraph [ref=f20e632]:
+            - text: 이 결정에 대한 통제력을 유지하려면 인간 사용자가 일련의 작업 또는 전체 작업을 정상적으로 중단할 수 있는 옵션을 허용해야 합니다. AI 에이전트를 중단할지 여부와 그 시기를 선택하려면 일부 중단은 득보다 실이 더 클 수 있으므로 신중하게 결정해야 합니다. 예를 들어, 생명을 위협하는 응급 상황에서는 결함이 있는 에이전트가 계속 지원하도록 허용하는 것이 완전히 종료하는 것보다 더 안전할 수 있습니다.
+            - superscript [ref=f20e633]: "5"
+        - heading "고유 에이전트 식별자" [level=3] [ref=f20e635]
+        - generic [ref=f20e637]:
+          - paragraph [ref=f20e638]: 에이전트 시스템이 악의적인 용도로 사용되는 위험을 줄이기 위해 고유 식별자를 도입할 수 있습니다. 에이전트의 외부 시스템 액세스에 이러한 식별자를 필수 요건으로 만들면 에이전트 개발자, 배포자 및 사용자의 출처를 더 쉽게 추적할 수 있습니다.
+          - paragraph [ref=f20e639]: 이 접근 방식은 필수적인 책임 계층을 추가합니다. 추적 가능성은 에이전트가 악의적 사용이나 의도치 않은 피해를 일으킬 때 책임 당사자를 식별하는 데 도움이 됩니다. 궁극적으로 이러한 종류의 보호 조치는, AI 에이전트를 위한 보다 안전한 운영 환경을 조성할 것입니다.
+        - heading "인간의 감독" [level=3] [ref=f20e641]
+        - generic [ref=f20e643]:
+          - paragraph [ref=f20e644]:
+            - text: 특히 새로운 환경에 적응하는 초기 단계에서 AI 에이전트의 학습 과정을 도우려면, 어느 정도의 인간의 감독이 도움이 될 수 있습니다. 그래서 이 가이드에 따르면, AI 에이전트는 자신의 성능을 기대 수준과 비교해 조정을 할 수 있습니다. 이러한 형태의 피드백은 사용자 선호도에 대한 에이전트의 적응력을 향상하는 데 도움이 됩니다.
+            - superscript [ref=f20e645]: "5"
+          - paragraph [ref=f20e646]:
+            - text: 이 보호조치 외에도 AI 에이전트가 영향력이 큰 조치를 취하기 전에 사람의 승인을 받도록 하는 것이 좋습니다. 예를 들어 대량 이메일 전송부터 금융 거래에 이르는 모든 작업에는 사람의 확인이 필요합니다.
+            - superscript [ref=f20e647]: "7"
+            - text: 이러한 고위험 도메인의 경우 일정 수준의 인간 모니터링이 권장됩니다.
+        - generic [ref=f20e649]:
+          - paragraph [ref=f20e650]: 작성자
+          - generic [ref=f20e652]:
+            - img "Anna" [ref=f20e656]
+            - generic [ref=f20e658]:
+              - link "Anna Gutowska" [ref=f20e659] [cursor=pointer]:
+                - /url: https://www.ibm.com/think/author/anna-gutowska
+              - paragraph [ref=f20e661]: AI Engineer, Developer Advocate
+              - paragraph [ref=f20e662]: IBM
+        - generic [ref=f20e665]:
+          - button [ref=f20e668] [cursor=pointer]
+          - button [ref=f20e673] [cursor=pointer]
+          - link [ref=f20e676] [cursor=pointer]:
+            - /url: https://www.linkedin.com/shareArticle?url=https://www.ibm.com/kr-ko/think/topics/ai-agents&title=AI%20에이전트
+            - button [ref=f20e678]
+          - link [ref=f20e681] [cursor=pointer]:
+            - /url: https://www.facebook.com/share.php?u=https://www.ibm.com/kr-ko/think/topics/ai-agents
+            - button [ref=f20e683]
+          - link [ref=f20e686] [cursor=pointer]:
+            - /url: https://x.com/intent/tweet?text=AI%20에이전트&url=https://www.ibm.com/kr-ko/think/topics/ai-agents
+            - button [ref=f20e688]
+        - generic [ref=f20e697]:
+          - generic [ref=f20e699]:
+            - heading "FAQ" [level=2] [ref=f20e701]
+            - generic:
+              - generic:
+                - list
+          - list [ref=f20e703]:
+            - listitem [ref=f20e704]:
+              - button "기업은 왜 AI 에이전트가 필요하나요?" [ref=f20e706] [cursor=pointer]
+            - listitem [ref=f20e710]:
+              - button "AI 에이전트는 어떤 전형적인 비즈니스 시나리오에 적합한가요?" [ref=f20e712] [cursor=pointer]
+            - listitem [ref=f20e716]:
+              - button "IBM의 AI 에이전트 플랫폼은 어떤 장점이 있나요?" [ref=f20e718] [cursor=pointer]
+            - listitem [ref=f20e722]:
+              - button "기업은 어떻게 IBM AI 에이전트 배포를 시작하나요?" [ref=f20e724] [cursor=pointer]
+          - separator [ref=f20e729]
+      - generic [ref=f20e731]:
+        - link [ref=f20e738] [cursor=pointer]:
+          - /url: https://www.ibm.com/kr-ko/forms/mkt-54067
+          - generic [ref=f20e742]:
+            - 'heading "ROI 실현 시작: 에이전틱 AI 실용 가이드" [level=3] [ref=f20e746]'
+            - paragraph [ref=f20e748]:
+              - paragraph [ref=f20e749]: 기업 전반에서 측정 가능한 ROI를 달성할 수 있도록 에이전틱 AI를 확장하는 방법을 알아보세요. 이 플레이북에서는 효과를 제한하는 주요 장벽, ROI를 효과적으로 측정하는 방법, 그리고 기업 전반에서 성공적인 도입을 추진하기 위한 실용적인 프레임워크를 설명합니다.
+            - link [ref=f20e752]:
+              - /url: https://www.ibm.com/kr-ko/forms/mkt-54067
+              - generic [ref=f20e753]: 가이드 받기
+        - link [ref=f20e764] [cursor=pointer]:
+          - /url: https://www.ibm.com/account/reg/signup?formid=news-urx-52954
+          - generic [ref=f20e768]:
+            - heading "최신 기술 뉴스를 놓치지 마세요." [level=3] [ref=f20e772]
+            - paragraph [ref=f20e774]:
+              - paragraph [ref=f20e775]: Think 뉴스레터에서 AI, 보안, 클라우드 등에 대한 인사이트, 연구 및 전문가 견해를 매주 확인하세요.
+            - link [ref=f20e778]:
+              - /url: https://www.ibm.com/account/reg/signup?formid=news-urx-52954
+              - generic [ref=f20e779]: 지금 구독하기
+    - generic [ref=f20e790]:
+      - generic [ref=f20e791]:
+        - generic [ref=f20e800]:
+          - generic [ref=f20e802]:
+            - heading "리소스" [level=2] [ref=f20e804]
+            - generic:
+              - generic:
+                - list
+          - region "Carousel" [ref=f20e806]:
+            - generic [ref=f20e810]:
+              - generic:
+                - link [ref=f20e812] [cursor=pointer]:
+                  - /url: https://www.ibm.com/thought-leadership/institute-business-value/report/enterprise-2030
+                  - generic "대체 텍스트" [ref=f20e813]:
+                    - generic [ref=f20e816]:
+                      - 'heading "2030년 엔터프라이즈: 지속적인 혁신을 위한 설계" [level=3] [ref=f20e820]'
+                      - paragraph [ref=f20e822]:
+                        - paragraph [ref=f20e823]: 2030년에 가장 성공적인 기업을 정의할 다섯 가지 예측과, 리더들이 AI 중심의 우위를 확보하기 위해 취할 수 있는 단계들을 확인하세요.
+                      - link [ref=f20e826]:
+                        - /url: https://www.ibm.com/thought-leadership/institute-business-value/report/enterprise-2030
+                        - generic [ref=f20e827]: 보고서 확인
+                - link [ref=f20e834] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/forms/mkt-54070
+                  - generic "대체 텍스트" [ref=f20e835]:
+                    - generic [ref=f20e838]:
+                      - 'heading "AI 거버넌스의 필수 과제: 진화하는 규제와 에이전틱 AI의 등장" [level=3] [ref=f20e842]'
+                      - paragraph [ref=f20e844]:
+                        - paragraph [ref=f20e845]: 변화하는 규제와 AI 에이전트의 등장이 어떻게 강력한 AI 거버넌스 프레임워크 구축의 필요성을 재편하고 있는지 알아보세요.
+                      - link [ref=f20e848]:
+                        - /url: https://www.ibm.com/kr-ko/forms/mkt-54070
+                        - generic [ref=f20e849]: 보고서 확인
+                - link [ref=f20e856] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/think/podcasts/techsplainers#tabs-fw-44e285b2cc-item-a3ea4f0927-tab
+                  - generic [ref=f20e860]:
+                    - heading [level=3] [ref=f20e864]
+                    - paragraph [ref=f20e866]:
+                      - paragraph [ref=f20e867]: IBM의 Techsplainers에서 핵심 개념부터 실제 사용 사례까지 에이전틱 AI의 필수 요소를 분석합니다. 짧고 명확한 에피소드를 통해 기본 사항을 빠르게 익힐 수 있습니다.
+                    - link [ref=f20e870]:
+                      - /url: https://www.ibm.com/kr-ko/think/podcasts/techsplainers#tabs-fw-44e285b2cc-item-a3ea4f0927-tab
+                      - generic [ref=f20e871]: 지금 바로 청취하기
+                - link [ref=f20e878] [cursor=pointer]:
+                  - /url: https://www.ibm.com/account/reg/signup?formid=urx-54227
+                  - generic [ref=f20e882]:
+                    - heading [level=3] [ref=f20e886]
+                    - paragraph [ref=f20e888]:
+                      - paragraph [ref=f20e889]: AI와 혁신을 핵심으로 삼아 생산성을 높이고 기업 혁신을 강화하는 검증된 전략을 알아보세요.
+                    - link [ref=f20e892]:
+                      - /url: https://www.ibm.com/account/reg/signup?formid=urx-54227
+                      - generic [ref=f20e893]: 안내서 읽기
+                - link [ref=f20e900] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/forms/mkt-53811
+                  - generic [ref=f20e904]:
+                    - heading [level=3] [ref=f20e908]
+                    - paragraph [ref=f20e910]:
+                      - paragraph [ref=f20e911]: 주요 사용 사례와 핵심 능력을 분석하여 단계별 권장 사항을 제공하는 이 종합 가이드를 통해 비즈니스에 적합한 솔루션을 선택하는 데 도움을 받으세요.
+                    - link [ref=f20e914]:
+                      - /url: https://www.ibm.com/kr-ko/forms/mkt-53811
+                      - generic [ref=f20e915]: 가이드 읽기
+                - link [ref=f20e922] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/think/videos/ai-academy/reimagine-business-productivity-with-ai
+                  - generic [ref=f20e926]:
+                    - heading [level=3] [ref=f20e930]
+                    - paragraph [ref=f20e932]:
+                      - paragraph [ref=f20e933]: AI 에이전트와 AI 어시스턴트를 함께 사용하여 새로운 차원의 생산성을 달성하는 방법을 알아보세요.
+                    - link [ref=f20e936]:
+                      - /url: https://www.ibm.com/kr-ko/think/videos/ai-academy/reimagine-business-productivity-with-ai
+                      - generic [ref=f20e937]: 지금 시청하세요
+                - link [ref=f20e944] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/products/watsonx-orchestrate/demos
+                  - generic [ref=f20e948]:
+                    - heading [level=3] [ref=f20e952]
+                    - paragraph [ref=f20e954]:
+                      - paragraph [ref=f20e955]: 생성형 AI 어시스턴트가 워크로드를 줄이고 생산성을 향상하는 방법을 알아보세요.
+                    - link [ref=f20e958]:
+                      - /url: https://www.ibm.com/kr-ko/products/watsonx-orchestrate/demos
+                      - generic [ref=f20e959]: 데모 시작하기
+                - link [ref=f20e966] [cursor=pointer]:
+                  - /url: https://www.ibm.com/thought-leadership/institute-business-value/report/agentic-ai-profits
+                  - generic [ref=f20e970]:
+                    - heading [level=3] [ref=f20e974]
+                    - paragraph [ref=f20e976]:
+                      - paragraph [ref=f20e977]: 조직이 서로 다른 파일럿을 통해 AI를 도입하는 것에서 AI를 사용하여 조직의 중심에서 혁신을 추진하는 것으로 전환하는 방법을 알아보세요.
+                    - link [ref=f20e980]:
+                      - /url: https://www.ibm.com/thought-leadership/institute-business-value/report/agentic-ai-profits
+                      - generic [ref=f20e981]: 보고서 확인
+                - link [ref=f20e988] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/forms/mkt-53501
+                  - generic [ref=f20e992]:
+                    - heading [level=3] [ref=f20e996]
+                    - paragraph [ref=f20e998]:
+                      - paragraph [ref=f20e999]: AI 에이전트를 통해 생성형 AI의 잠재력을 최대한으로 활용하는 방법을 알아보세요.
+                    - link [ref=f20e1002]:
+                      - /url: https://www.ibm.com/kr-ko/forms/mkt-53501
+                      - generic [ref=f20e1003]: 보고서 확인
+                - link [ref=f20e1010] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/think/podcasts/ai-in-action/how-ai-agents-will-reinvent-productivity
+                  - generic [ref=f20e1014]:
+                    - heading [level=3] [ref=f20e1018]
+                    - paragraph [ref=f20e1020]:
+                      - paragraph [ref=f20e1021]: AI를 사용하여 더 창의적이고 효율적으로 일하고 AI 에이전트와 긴밀히 협력하는 미래에 적응하는 방법을 알아보세요.
+                    - link [ref=f20e1024]:
+                      - /url: https://www.ibm.com/kr-ko/think/podcasts/ai-in-action/how-ai-agents-will-reinvent-productivity
+                      - generic [ref=f20e1025]: 지금 바로 청취하기
+                - link [ref=f20e1032] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/new/announcements/productivity-revolution-with-ai-agents-that-work-across-stack
+                  - generic [ref=f20e1036]:
+                    - heading [level=3] [ref=f20e1040]
+                    - paragraph [ref=f20e1042]:
+                      - paragraph [ref=f20e1043]: AI 혁명의 중요한 전환점이 될 새로운 AI 에이전트의 최신 동향을 확인하세요.
+                    - link [ref=f20e1046]:
+                      - /url: https://www.ibm.com/kr-ko/new/announcements/productivity-revolution-with-ai-agents-that-work-across-stack
+                      - generic [ref=f20e1047]: 뉴스 읽기
+                - link [ref=f20e1054] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/think/podcasts/mixture-of-experts/future-of-ai-agents-ai-energy-consumption-anthropic-computer-use-google-watermarking-ai
+                  - generic [ref=f20e1058]:
+                    - heading [level=3] [ref=f20e1062]
+                    - paragraph [ref=f20e1064]:
+                      - paragraph [ref=f20e1065]: 이번 Mix of Experts 에피소드에서 IBM의 AI 전문가들과 함께 AI 에이전트의 미래 등에 대해 자세히 알아보세요.
+                    - link [ref=f20e1068]:
+                      - /url: https://www.ibm.com/kr-ko/think/podcasts/mixture-of-experts/future-of-ai-agents-ai-energy-consumption-anthropic-computer-use-google-watermarking-ai
+                      - generic [ref=f20e1069]: 지금 바로 청취하기
+                - link [ref=f20e1076] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/case-studies/comparus-gmbh
+                  - generic [ref=f20e1080]:
+                    - heading [level=3] [ref=f20e1084]
+                    - paragraph [ref=f20e1086]:
+                      - paragraph [ref=f20e1087]: Comparus는 watsonx.ai 솔루션을 활용해 새로운 상호작용 모델로서 대화형 뱅킹의 가능성을 인상적으로 보여주었습니다.
+                    - link [ref=f20e1090]:
+                      - /url: https://www.ibm.com/kr-ko/case-studies/comparus-gmbh
+                      - generic [ref=f20e1091]: 사례 연구 읽기
+            - navigation "Carousel Navigation" [ref=f20e1097]:
+              - button "previous" [disabled] [ref=f20e1098]
+              - generic [ref=f20e1101]: 1 / 7
+              - button "next" [ref=f20e1102] [cursor=pointer]
+            - generic [ref=f20e1105]: Slide 1 of 7. Showing 2 items.
+        - generic [ref=f20e1112]:
+          - heading "관련 솔루션 관련 솔루션" [level=2] [ref=f20e1113]
+          - generic [ref=f20e1117]:
+            - generic:
+              - generic [ref=f20e1118]:
+                - heading "비즈니스용 AI 에이전트" [level=4] [ref=f20e1122]
+                - generic [ref=f20e1125]:
+                  - paragraph [ref=f20e1126]: 생성형 AI로 워크플로와 프로세스를 자동화하는 강력한 AI 어시스턴트 및 에이전트를 구축, 배포, 관리하세요.
+                  - list
+                - link [ref=f20e1128] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/products/watsonx-orchestrate
+                  - generic "대체 텍스트" [ref=f20e1129]:
+                    - link [ref=f20e1130]:
+                      - /url: https://www.ibm.com/kr-ko/products/watsonx-orchestrate
+              - generic [ref=f20e1136]:
+                - heading "IBM AI 에이전트 솔루션" [level=4] [ref=f20e1140]
+                - paragraph [ref=f20e1144]: 믿을 수 있는 AI 솔루션으로 비즈니스의 미래를 설계하세요.
+                - link [ref=f20e1146] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/ai-agents
+                  - generic "대체 텍스트" [ref=f20e1147]:
+                    - link [ref=f20e1148]:
+                      - /url: https://www.ibm.com/kr-ko/ai-agents
+              - generic [ref=f20e1154]:
+                - heading "IBM Consulting AI 서비스" [level=4] [ref=f20e1158]
+                - paragraph [ref=f20e1162]: IBM Consulting AI 서비스는 기업이 AI 활용 방식을 재구상하여 혁신을 달성하도록 지원합니다.
+                - link [ref=f20e1164] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/consulting/artificial-intelligence
+                  - generic "대체 텍스트" [ref=f20e1165]:
+                    - link [ref=f20e1166]:
+                      - /url: https://www.ibm.com/kr-ko/consulting/artificial-intelligence
+        - generic [ref=f20e1180]:
+          - heading "다음 단계 안내" [level=2] [ref=f20e1181]
+          - paragraph [ref=f20e1185]: 사전 구축된 앱과 스킬을 사용자 정의하든, AI 스튜디오를 사용하여 맞춤형 에이전틱 서비스를 구축하고 배포하든, IBM watsonx 플랫폼이 모든 것을 지원합니다.
+          - list [ref=f20e1186]:
+            - listitem [ref=f20e1187]:
+              - link "대체 텍스트" [ref=f20e1188] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/products/watsonx-orchestrate
+                - generic [ref=f20e1189]: watsonx Orchestrate 살펴보기
+            - listitem [ref=f20e1192]:
+              - link "대체 텍스트" [ref=f20e1193] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/products/watsonx-ai
+                - generic [ref=f20e1194]: watsonx.ai 살펴보기
+      - generic [ref=f20e1201]:
+        - heading "각주" [level=5] [ref=f20e1204]
+        - paragraph [ref=f20e1208]:
+          - text: "1 Andrew Zhao, Daniel Huang, Quentin Xu, Matthieu Lin, Yong-Jin Liu and Gao Huang, “Expel: LLM agents are experiential learners,” Proceedings of the AAAI conference on artificial intelligence, Vol. 38, No. 17, pp. 19632-19642, 2024,"
+          - link "https://ojs.aaai.org/index.php/AAAI/article/view/29936" [ref=f20e1209] [cursor=pointer]:
+            - /url: https://ojs.aaai.org/index.php/AAAI/article/view/29936
+            - text: https://ojs.aaai.org/index.php/AAAI/article/view/29936
+            - generic [ref=f20e1210]: 
+          - text: \ 2 Yonadov Shavit, Sandhini Agarwal, Miles Brundage, Steven Adler, Cullen O’Keefe, Rosie Campbell, Teddy Lee, Pamela Mishkin, Tyna Eloundou, Alan Hickey, Katarina Slama, Lama Ahmad, Paul McMillan, Alex Beutel, Alexandre Passos and David G. Robinson, “Practices for governing agentic AI Systems,” OpenAI, 2023,
+          - link "https://arxiv.org/pdf/2401.13138v3" [ref=f20e1211] [cursor=pointer]:
+            - /url: https://arxiv.org/pdf/2401.13138v3
+            - text: https://arxiv.org/pdf/2401.13138v3
+            - generic [ref=f20e1212]: 
+          - text: "3 Tula Masterman, Sandi Besen, Mason Sawtell and Alex Chao, “The landscape of emerging AI agent architectures for reasoning, planning and tool calling: A Survey” arXiv preprint, 2024,"
+          - link "https://arxiv.org/abs/2404.11584" [ref=f20e1213] [cursor=pointer]:
+            - /url: https://arxiv.org/abs/2404.11584
+            - text: https://arxiv.org/abs/2404.11584
+            - generic [ref=f20e1214]: 
+          - text: 4 Gautier Dagan, Frank Keller and Alex Lascarides, “Dynamic planning with an LLM,” arXiv preprint, 2023
+          - link "https://arxiv.org/abs/2308.06391" [ref=f20e1215] [cursor=pointer]:
+            - /url: https://arxiv.org/abs/2308.06391
+            - text: https://arxiv.org/abs/2308.06391
+            - generic [ref=f20e1216]: 
+          - text: "5 Binfeng Xu, Zhiyuan Peng, Bowen Lei, Subhabrata Mukherjee, Yuchen Liu and Dongkuan Xu, “ReWOO: Decoupling reasoning from observations for efficient augmented language models,” arXiv preprint, 2023"
+          - link "https://arxiv.org/abs/2305.18323" [ref=f20e1217] [cursor=pointer]:
+            - /url: https://arxiv.org/abs/2305.18323
+            - text: https://arxiv.org/abs/2305.18323
+            - generic [ref=f20e1218]: 
+          - text: 6 Sebastian Schmid, Daniel Schraudner and Andreas Harth, “Performance comparison of simple reflex agents using stigmergy with model-based agents in self-organizing transportation.” IEEE International conference on autonomic computing and self-organizing systems companion, pp. 93–98, 2021,
+          - link "https://ieeexplore.ieee.org/document/9599196" [ref=f20e1219] [cursor=pointer]:
+            - /url: https://ieeexplore.ieee.org/document/9599196
+            - text: https://ieeexplore.ieee.org/document/9599196
+            - generic [ref=f20e1220]: 
+          - text: 7 Veselka Sasheva Petrova-Dimitrova, “Classifications of intelligence agents and their applications,” Fundamental sciences and applications, Vol. 28, No. 1, 2022. 8 Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu Chen, Yankai Lin, Wayne Xin Zhao, Zhewei Wei and Jirong Wen, “A survey on large language model based autonomous agents,” Frontiers of computer science, Vol. 18, No. 6, 2024,
+          - link "https://link.springer.com/article/10.1007/s11704-024-40231-1" [ref=f20e1221] [cursor=pointer]:
+            - /url: https://link.springer.com/article/10.1007/s11704-024-40231-1
+            - text: https://link.springer.com/article/10.1007/s11704-024-40231-1
+            - generic [ref=f20e1222]: 
+          - text: 9 Jaya R. Haleema, Haleema, N. C. S. N. Narayana, “Enhancing a traditional health care system of an organization for better service with agent technology by ensuring confidentiality of patients’ medical information,” Cybernetics and information technologies, Vol. 12, No. 3, pp.140-156, 2013,
+          - link "https://sciendo.com/article/10.2478/cait-2013-0031" [ref=f20e1223] [cursor=pointer]:
+            - /url: https://sciendo.com/article/10.2478/cait-2013-0031
+            - text: https://sciendo.com/article/10.2478/cait-2013-0031
+            - generic [ref=f20e1224]: 
+          - text: 10 Jingwei Huang, Wael Khallouli, Ghaith Rabadi and Mamadou Seck, “Intelligent agent for hurricane emergency identification and text information extraction from streaming social media big data,” International journal of critical infrastructures, Vol. 19, No. 2, pp. 124–139, 2023,
+          - link "https://arxiv.org/abs/2106.07114" [ref=f20e1225] [cursor=pointer]:
+            - /url: https://arxiv.org/abs/2106.07114
+            - text: https://arxiv.org/abs/2106.07114
+            - generic [ref=f20e1226]: 
+          - text: 11 Junyou Li, Qin Zhang, Yangbin Yu, Qiang Fu and Deheng Ye. “More agents is all you need.” arXiv preprint, 2024,
+          - link "https://arxiv.org/abs/2402.05120" [ref=f20e1227] [cursor=pointer]:
+            - /url: https://arxiv.org/abs/2402.05120
+            - text: https://arxiv.org/abs/2402.05120
+            - generic [ref=f20e1228]: 
+          - text: "12 Joon Sung Park, Joseph O’Brien, Carrie Jun Cai, Meredith Ringel Morris, Percy Liang and Michael S. Bernstein, “Generative agents: Interactive simulacra of human behavior,” Proceedings of the 36th annual ACM symposium on user interface software and technology, pp. 1–22, 2023,"
+          - link "https://dl.acm.org/doi/10.1145/3586183.3606763" [ref=f20e1229] [cursor=pointer]:
+            - /url: https://dl.acm.org/doi/10.1145/3586183.3606763
+            - text: https://dl.acm.org/doi/10.1145/3586183.3606763
+            - generic [ref=f20e1230]: 
+          - text: 13 Alan Chan, Carson Ezell, Max Kaufmann, Kevin Wei, Lewis Hammond, Herbie Bradley, Emma Bluemke, Nitarshan Rajkumar, David Krueger, Noam Kolt, Lennart Heim and Markus Anderljung, “Visibility into AI agents,” The 2024 ACM Conference on fairness, accountability and transparency, pp. 958–973, 2024,
+          - link "https://arxiv.org/abs/2401.13138" [ref=f20e1231] [cursor=pointer]:
+            - /url: https://arxiv.org/abs/2401.13138
+            - text: https://arxiv.org/abs/2401.13138
+            - generic [ref=f20e1232]: 
+          - text: 14 Devjeet Roy, Xuchao Zhang, Rashi Bhave, Chetan Bansal, Pedro Las-Casas, Rodrigo Fonseca and Saravan Rajmohan, “Exploring LLM-based agents for root cause analysis,” arXiv preprint, 2024,
+          - link "https://arxiv.org/abs/2403.04123" [ref=f20e1233] [cursor=pointer]:
+            - /url: https://arxiv.org/abs/2403.04123
+            - text: https://arxiv.org/abs/2403.04123
+            - generic [ref=f20e1234]: 
+    - contentinfo "footer" [ref=f20e1238]:
+      - generic [ref=f20e1242]:
+        - link "IBM logo" [ref=f20e1244] [cursor=pointer]:
+          - /url: https://www.ibm.com/
+          - img "IBM Logo" [ref=f20e1245]
+        - navigation "Footer navigation" [ref=f20e1247]:
+          - list [ref=f20e1248]:
+            - generic:
+              - listitem [ref=f20e1249]:
+                - heading "탐색" [level=2] [ref=f20e1250]
+                - list [ref=f20e1253]:
+                  - generic:
+                    - listitem [ref=f20e1254]:
+                      - link "제품" [ref=f20e1255] [cursor=pointer]:
+                        - /url: https://www.ibm.com/kr-ko/products?lnk=flatitem
+                    - listitem [ref=f20e1256]:
+                      - link "컨설팅 서비스" [ref=f20e1257] [cursor=pointer]:
+                        - /url: https://www.ibm.com/kr-ko/consulting?lnk=flatitem
+                    - listitem [ref=f20e1258]:
+                      - link "산업" [ref=f20e1259] [cursor=pointer]:
+                        - /url: https://www.ibm.com/kr-ko/industries?lnk=flatitem
+                    - listitem [ref=f20e1260]:
+                      - link "사례 연구" [ref=f20e1261] [cursor=pointer]:
+                        - /url: https://www.ibm.com/kr-ko/case-studies?lnk=flatitem
+                    - listitem [ref=f20e1262]:
+                      - link "파이낸싱" [ref=f20e1263] [cursor=pointer]:
+                        - /url: https://www.ibm.com/kr-ko/financing?lnk=flatitem
+                    - listitem [ref=f20e1264]:
+                      - link "연구" [ref=f20e1265] [cursor=pointer]:
+                        - /url: https://research.ibm.com/?lnk=flatitem
+              - listitem [ref=f20e1266]:
+                - heading "팔로우" [level=2] [ref=f20e1267]
+                - list [ref=f20e1270]:
+                  - generic:
+                    - listitem [ref=f20e1271]:
+                      - link "LinkedIn" [ref=f20e1272] [cursor=pointer]:
+                        - /url: https://www.linkedin.com/company/ibm
+                    - listitem [ref=f20e1273]:
+                      - link "X" [ref=f20e1274] [cursor=pointer]:
+                        - /url: http://x.com/ibm
+                    - listitem [ref=f20e1275]:
+                      - link "Instagram" [ref=f20e1276] [cursor=pointer]:
+                        - /url: https://www.instagram.com/ibm
+                    - listitem [ref=f20e1277]:
+                      - link "YouTube" [ref=f20e1278] [cursor=pointer]:
+                        - /url: https://www.youtube.com/@IBM
+                    - listitem [ref=f20e1279]:
+                      - link "팟캐스트" [ref=f20e1280] [cursor=pointer]:
+                        - /url: https://www.ibm.com/think/podcasts
+              - listitem [ref=f20e1281]:
+                - heading "연결" [level=2] [ref=f20e1282]
+                - list [ref=f20e1285]:
+                  - generic:
+                    - listitem [ref=f20e1286]:
+                      - link "비즈니스 파트너" [ref=f20e1287] [cursor=pointer]:
+                        - /url: https://www.ibm.com/partnerplus/directory/companies
+                    - listitem [ref=f20e1288]:
+                      - link "문서" [ref=f20e1289] [cursor=pointer]:
+                        - /url: https://www.ibm.com/docs/ko?lnk=flathl
+                    - listitem [ref=f20e1290]:
+                      - link "이벤트" [ref=f20e1291] [cursor=pointer]:
+                        - /url: https://www.ibm.com/events/
+                    - listitem [ref=f20e1292]:
+                      - link "뉴스레터" [ref=f20e1293] [cursor=pointer]:
+                        - /url: https://www.ibm.com/kr-ko/subscribe/
+                    - listitem [ref=f20e1294]:
+                      - link "지원" [ref=f20e1295] [cursor=pointer]:
+                        - /url: https://www.ibm.com/mysupport/s/?language=ko&lnk=flathl
+                    - listitem [ref=f20e1296]:
+                      - link "TechXchange community" [ref=f20e1297] [cursor=pointer]:
+                        - /url: https://community.ibm.com/community/user/home?lnk=fpo
+              - listitem [ref=f20e1298]:
+                - heading "소개" [level=2] [ref=f20e1299]
+                - list [ref=f20e1302]:
+                  - generic:
+                    - listitem [ref=f20e1303]:
+                      - link "개요" [ref=f20e1304] [cursor=pointer]:
+                        - /url: https://www.ibm.com/kr-ko/about/?lnk=flatitem
+                    - listitem [ref=f20e1305]:
+                      - link "채용 정보" [ref=f20e1306] [cursor=pointer]:
+                        - /url: https://www.ibm.com/careers/us-en?lnk=flathl
+                    - listitem [ref=f20e1307]:
+                      - link "투자자 관계" [ref=f20e1308] [cursor=pointer]:
+                        - /url: https://www.ibm.com/investor?lnk=flatitem
+                    - listitem [ref=f20e1309]:
+                      - link "리더십" [ref=f20e1310] [cursor=pointer]:
+                        - /url: https://newsroom.ibm.com/executive-bios
+                    - listitem [ref=f20e1311]:
+                      - link "뉴스룸" [ref=f20e1312] [cursor=pointer]:
+                        - /url: https://kr.newsroom.ibm.com/
+                    - listitem [ref=f20e1313]:
+                      - link "보안, 개인정보 보호 및 신뢰" [ref=f20e1314] [cursor=pointer]:
+                        - /url: https://www.ibm.com/trust?lnk=flatitem
+      - navigation "Legal Navigation" [ref=f20e1316]:
+        - list [ref=f20e1318]:
+          - generic:
+            - listitem [ref=f20e1319]:
+              - link "IBM에 문의하기" [ref=f20e1320] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/contact
+            - listitem [ref=f20e1321]:
+              - link "개인정보 보호" [ref=f20e1322] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/privacy
+            - listitem [ref=f20e1323]:
+              - link "이용 약관" [ref=f20e1324] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/legal/terms?lnk=flg-tous-usen
+            - listitem [ref=f20e1325]:
+              - link "접근성" [ref=f20e1326] [cursor=pointer]:
+                - /url: https://www.ibm.com/able/?lnk=flg-acce-usen
+            - listitem [ref=f20e1327]:
+              - link "한국IBM 개인정보처리방침" [ref=f20e1328] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/privacy/customerprivacypolicy
+            - listitem [ref=f20e1329]:
+              - link "영상정보 처리기기 운영방침" [ref=f20e1330] [cursor=pointer]:
+                - /url: https://www.ibm.com/kr-ko/privacy/videopolicy
+            - complementary "Open Cookie Preferences Modal" [ref=f20e1331]:
+              - link "Cookie Preferences, opens a dedicated popup modal window" [ref=f20e1332] [cursor=pointer]: 쿠키 환경설정
+  - banner "consent_blackbar":
+    - generic [ref=f20e1347]:
+      - generic [ref=f20e1350]:
+        - text: 본 사이트의 쿠키 정보
+        - generic [ref=f20e1351]:
+          - generic [ref=f20e1352]: 웹 사이트가 제대로 작동하려면 일부 쿠키가 필요합니다(필수사항). 또한 다른 쿠키는 사이트 사용을 분석하고 사용자 경험을 개선하며 광고를 목적으로 귀하의 동의에 따라 사용될 수 있습니다. 이러한 목적을 위해 IBM은 쿠키를 통해 수집된 개인 정보를 전 세계 IBM 자회사 및 제3자와 공유할 수 있습니다.
+          - generic [ref=f20e1353]:
+            - text: 자세한 정보는
+            - button "쿠키 환경 설정" [ref=f20e1354] [cursor=pointer]
+            - text: 옵션을 확인해 주시기 바랍니다. IBM 웹사이트를 방문함으로써 귀하는 IBM의
+            - link "개인정보처리방침" [ref=f20e1355] [cursor=pointer]:
+              - /url: https://www.ibm.com/kr-ko/privacy
+            - text: 에 따라 당사가 정보를 처리하는 것에 동의합니다.
+          - generic [ref=f20e1356]:
+            - text: 원활한 탐색을 제공하기 위해 귀하의 쿠키 환경 설정은
+            - link "여기에" [ref=f20e1357] [cursor=pointer]:
+              - /url: "#truste_domain_list"
+            - text: 나열된 IBM 웹 도메인 전체에서 공유됩니다.
+      - generic [ref=f20e1358]:
+        - button "모두 동의" [ref=f20e1359] [cursor=pointer]
+        - button "필수사항만" [ref=f20e1360] [cursor=pointer]
+  - generic:
+    - generic:
+      - complementary "Chat launcher":
+        - button "Open chat" [ref=f20e1362] [cursor=pointer]

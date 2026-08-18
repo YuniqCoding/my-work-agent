@@ -1,0 +1,679 @@
+- generic [active] [ref=e1]:
+  - link "본문으로 이동" [ref=e3] [cursor=pointer]:
+    - /url: "#bodyContent"
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - navigation "사이트" [ref=e7]:
+        - generic "주 메뉴" [ref=e8]:
+          - button "주 메뉴" [ref=e9] [cursor=pointer]
+      - link [ref=e13] [cursor=pointer]:
+        - /url: /wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8
+        - img "위키백과" [ref=e16]
+    - generic [ref=e17]:
+      - search [ref=e18]:
+        - link "검색" [ref=e19] [cursor=pointer]:
+          - /url: /wiki/%ED%8A%B9%EC%88%98:%EA%B2%80%EC%83%89
+      - navigation "개인 도구" [ref=e22]:
+        - generic [ref=e23]:
+          - navigation "외관" [ref=e24]:
+            - generic "문서의 글꼴 크기, 폭, 색의 모습을 변경합니다" [ref=e25]:
+              - button "외관" [ref=e26] [cursor=pointer]
+              - generic [ref=e27]: 외관
+          - list [ref=e32]:
+            - listitem [ref=e33]:
+              - link "기부" [ref=e34] [cursor=pointer]:
+                - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=ko.wikipedia.org&uselang=ko
+            - listitem [ref=e35]:
+              - link "계정 만들기" [ref=e36] [cursor=pointer]:
+                - /url: /w/index.php?title=%ED%8A%B9%EC%88%98:%EA%B3%84%EC%A0%95%EB%A7%8C%EB%93%A4%EA%B8%B0&returnto=%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC%3A%EB%8C%80%EB%AC%B8
+            - listitem [ref=e37]:
+              - link "로그인" [ref=e38] [cursor=pointer]:
+                - /url: /w/index.php?title=%ED%8A%B9%EC%88%98:%EB%A1%9C%EA%B7%B8%EC%9D%B8&returnto=%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC%3A%EB%8C%80%EB%AC%B8
+  - generic [ref=e40]:
+    - main [ref=e42]:
+      - generic [ref=e44]:
+        - navigation "이름공간" [ref=e46]:
+          - list [ref=e49]:
+            - listitem [ref=e50]:
+              - link "대문" [ref=e51] [cursor=pointer]:
+                - /url: /wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8
+            - listitem [ref=e53]:
+              - link "토론" [ref=e54] [cursor=pointer]:
+                - /url: /wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC%ED%86%A0%EB%A1%A0:%EB%8C%80%EB%AC%B8
+        - generic [ref=e56]:
+          - navigation "보기" [ref=e57]:
+            - list [ref=e60]:
+              - listitem [ref=e61]:
+                - link "읽기" [ref=e62] [cursor=pointer]:
+                  - /url: /wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8
+              - listitem [ref=e64]:
+                - link "원본 보기" [ref=e65] [cursor=pointer]:
+                  - /url: /w/index.php?title=%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8&action=edit
+              - listitem [ref=e67]:
+                - link "역사 보기" [ref=e68] [cursor=pointer]:
+                  - /url: /w/index.php?title=%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8&action=history
+          - navigation "페이지 도구" [ref=e70]:
+            - generic [ref=e71]:
+              - button "도구" [ref=e72] [cursor=pointer]
+              - generic [ref=e73]: 도구
+      - generic "위키백과:대문" [ref=e76]:
+        - generic [ref=e79]:
+          - generic [ref=e81]:
+            - paragraph [ref=e82]:
+              - link "위키백과" [ref=e84] [cursor=pointer]:
+                - /url: https://ko.wikipedia.org/wiki/위키백과:소개
+            - paragraph [ref=e85]:
+              - text: 우리 모두가 만들어가는 자유 백과사전
+              - generic [ref=e86]:
+                - text: 문서
+                - link "755,661" [ref=e87] [cursor=pointer]:
+                  - /url: https://ko.wikipedia.org/wiki/위키백과:통계
+                  - generic "넘겨주기와 막다른 문서를 제외한 모든 글의 수" [ref=e88]: 755,661
+                - text: 개와 최근 기여자
+                - link "5,588" [ref=e91] [cursor=pointer]:
+                  - /url: https://ko.wikipedia.org/wiki/위키백과:통계
+                - text: 명
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - generic [ref=e95]:
+                  - link "위키백과:사랑방" [ref=e98] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:사랑방
+                  - paragraph [ref=e101]:
+                    - link "사랑방" [ref=e103] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:사랑방
+                    - text: 다른 분들과 의견을 교환해봐요!
+                - generic [ref=e104]:
+                  - link "위키백과:질문방" [ref=e107] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:질문방
+                  - paragraph [ref=e110]:
+                    - link "질문방" [ref=e112] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:질문방
+                    - text: 지침으로 해소되지 않는 의문을 풀어봐요!
+                - generic [ref=e113]:
+                  - link "위키백과:사용자 모임" [ref=e116] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:사용자_모임
+                  - paragraph [ref=e119]:
+                    - link "사용자 모임" [ref=e121] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:사용자_모임
+                    - text: 커뮤니티 포털에 방문해 보세요!
+                - generic [ref=e122]:
+                  - link "위키백과:정책과 지침" [ref=e125] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:정책과_지침
+                  - paragraph [ref=e128]:
+                    - link "정책과 지침" [ref=e130] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:정책과_지침
+                    - text: 편집하시기 전에 한번 읽어주세요!
+              - generic [ref=e131]:
+                - link "위키백과 참여하기" [ref=e135] [cursor=pointer]:
+                  - /url: https://ko.wikipedia.org/wiki/위키백과:위키백과에_참여하기
+                - generic [ref=e136]:
+                  - link "위키백과:환영합니다" [ref=e139] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:환영합니다
+                  - paragraph [ref=e142]:
+                    - link "환영합니다!" [ref=e144] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:환영합니다
+                    - generic [ref=e145]: 위키백과는 여러분을 환영합니다.이것부터 시작해 볼까요?
+                - generic [ref=e146]:
+                  - link "도움말:소개" [ref=e149] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/도움말:소개
+                  - paragraph [ref=e152]:
+                    - link "위키백과 길라잡이" [ref=e154] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/도움말:소개
+                    - text: 여러분을 위키인으로 만들어줄 가이드북!
+                - generic [ref=e155]:
+                  - link "도움말:새 문서 만들기" [ref=e158] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/도움말:새_문서_만들기
+                  - paragraph [ref=e161]:
+                    - link "새 문서 만들기 도움말" [ref=e163] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/도움말:새_문서_만들기
+                    - text: 새 문서를 만드는 방법에 대해 안내합니다.
+                - generic [ref=e164]:
+                  - link "도움말:문서 편집하기" [ref=e167] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/도움말:문서_편집하기
+                  - paragraph [ref=e170]:
+                    - link "문서 편집 도움말" [ref=e172] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/도움말:문서_편집하기
+                    - text: 문서를 편집하는 방법에 대해 안내합니다.
+                - generic [ref=e173]:
+                  - link "도움말:그림 올리기" [ref=e176] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/도움말:그림_올리기
+                  - paragraph [ref=e179]:
+                    - link "그림 올리기 도움말" [ref=e181] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/도움말:그림_올리기
+                    - text: 그림을 올리는 방법에 대해 안내합니다.
+                - generic [ref=e182]:
+                  - link "위키백과:지원 단체" [ref=e185] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:지원_단체
+                  - paragraph [ref=e188]:
+                    - link "지원 단체" [ref=e190] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:지원_단체
+                    - text: 위키백과 커뮤니티를 지원하는 단체는?
+              - generic [ref=e191]:
+                - link "위키백과 소개" [ref=e195] [cursor=pointer]:
+                  - /url: https://ko.wikipedia.org/wiki/위키백과:소개
+                - generic [ref=e196]:
+                  - paragraph [ref=e197]:
+                    - link "위키백과" [ref=e199] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과
+                    - text: 는
+                    - link "위키" [ref=e200] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키
+                    - text: 를 이용하여 전 세계 사람들이 함께 만들어가는
+                    - link "웹 기반" [ref=e201] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/월드_와이드_웹
+                    - text: 의 다언어
+                    - link "백과사전" [ref=e202] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/백과사전
+                    - text: 입니다. 위키백과는
+                    - link "중립적" [ref=e203] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:중립적_시각
+                    - text: 이고
+                    - link "검증 가능" [ref=e204] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:확인_가능
+                    - text: 한
+                    - link "자유 콘텐츠" [ref=e205] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/자유_콘텐츠
+                    - text: 백과사전의 제공을 목적으로 하는 프로젝트로, 누구나 참여하여 문서를 수정하고 발전시킬 수 있습니다.
+                  - paragraph [ref=e206]:
+                    - text: 위키백과는
+                    - link "다섯 가지 기본 원칙" [ref=e207] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:다섯_원칙
+                    - text: 에 따라 운영됩니다. 모든 문서는
+                    - link "크리에이티브 커먼즈 저작자표시-동일조건변경허락 4.0" [ref=e209] [cursor=pointer]:
+                      - /url: https://creativecommons.org/licenses/by-sa/4.0/deed.ko
+                    - text: 에 따라 사용할 수 있으며, 복사, 수정과 배포가 자유롭고 상업적 목적의 사용도 가능합니다.
+              - generic [ref=e210]:
+                - link "오늘의 그림" [ref=e214] [cursor=pointer]:
+                  - /url: https://ko.wikipedia.org/wiki/위키백과:오늘의_그림
+                - generic [ref=e215]:
+                  - link [ref=e218] [cursor=pointer]:
+                    - /url: https://commons.wikimedia.org/wiki/File:St._Wolfgang_kath._Pfarrkirche_Pacher-Altar_Lazarus_01.jpg
+                  - text: 위 그림은
+                  - link "위키미디어 공용" [ref=e220] [cursor=pointer]:
+                    - /url: https://commons.wikimedia.org/wiki/Commons:Picture%20of%20the%20day/ko
+                  - text: 에서 가져왔습니다.
+                - link "더 보기..." [ref=e223] [cursor=pointer]:
+                  - /url: https://ko.wikipedia.org/wiki/위키백과:오늘의_그림/역사
+            - generic [ref=e224]:
+              - generic [ref=e225]:
+                - generic [ref=e226]:
+                  - 'link "알찬 글: Janet(s)" [ref=e229] [cursor=pointer]':
+                    - /url: https://ko.wikipedia.org/wiki/Janet(s)
+                  - link "더 보기" [ref=e232] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:알찬_글
+                - generic [ref=e234]:
+                  - figure [ref=e235]:
+                    - link "Janet(s)" [ref=e236] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/Janet(s)
+                  - paragraph [ref=e238]:
+                    - text: "\""
+                    - link "Janet(s)" [ref=e240] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/Janet(s)
+                    - text: "\"은"
+                    - link "미국" [ref=e241] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/미국
+                    - text: 의
+                    - link "판타지" [ref=e242] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/판타지
+                    - link "코미디" [ref=e243] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/텔레비전_코미디
+                    - text: 텔레비전 시리즈 《
+                    - link "굿 플레이스" [ref=e244] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/굿_플레이스
+                    - text: 》
+                    - link "세 번째 시즌" [ref=e245] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/굿_플레이스_시즌_3
+                    - text: 의 열 번째 에피소드이다. 2018년 12월 6일에
+                    - link "NBC" [ref=e246] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/NBC
+                    - text: 를 통해 미국에서 처음 방영되었다. 조시 시겔과 딜런 모건이 각본을,
+                    - link "모건 새킷" [ref=e247] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/모건_새킷
+                    - text: 이 연출을 맡았다.
+                  - paragraph [ref=e248]: 엘리너, 치디, 타하니, 제이슨은 사후 세계의 존재를 시즌 3 초반에 다시 알게 되었고, 사후 세계의 설계자인 마이클과 그의 비서 재닛과 함께 지구에 있는 사람들을 돕는 중이었다. 네 사람은 배드 플레이스의 악마들을 피해 도망치던 중 자신들이 모두 각각 재닛으로 변한 모습을 발견한다. 엘리너는 치디를 향한 자신의 감정을 털어놓고 싶어 하지만, 치디가 이를 외면하자 정체성의 혼란을 겪게 된다. 한편, 마이클과 재닛은 배드 플레이스에서 점수 체계를 조작하고 있는지 확인하기 위해 사람들의 행동에 점수를 부여하고 계산하는 사후 세계 회계팀을 방문한다.
+                  - text: "\"Janet(s)\"은 첫 방영 당시 258만 명의 시청자를 기록했고, 여러 매체에서 2018년 최고의 텔레비전 에피소드 중 하나로 선정되었다. 또한"
+                  - link "휴고상" [ref=e249] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/휴고상
+                  - text: 최우수 드라마틱 프레젠테이션, 숏폼 부문을 수상했고, 각본을 담당한 시걸과 모건은
+                  - link "프라임타임 에미상" [ref=e250] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/프라임타임_에미상
+                  - text: 의 코미디 시리즈 최우수 각본상에 후보로 올랐다.
+                - separator [ref=e251]
+                - generic [ref=e252]:
+                  - 'link "좋은 글: 10일 전쟁" [ref=e255] [cursor=pointer]':
+                    - /url: https://ko.wikipedia.org/wiki/10일_전쟁
+                  - link "더 보기" [ref=e258] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:좋은_글
+                - separator [ref=e260]
+                - generic [ref=e261]:
+                  - 'link "알찬 목록: 케이트 부시의 노래 목록" [ref=e264] [cursor=pointer]':
+                    - /url: https://ko.wikipedia.org/wiki/케이트_부시의_노래_목록
+                  - link "더 보기" [ref=e267] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:알찬_목록
+              - generic [ref=e269]:
+                - generic [ref=e270]:
+                  - link "새로 들어온 소식" [ref=e273] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/포털:요즘_화제
+                  - link "이게 뭔가요?" [ref=e276] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:새로_들어온_소식
+                - generic [ref=e278]:
+                  - figure [ref=e279]:
+                    - link [ref=e280] [cursor=pointer]:
+                      - /url: https://commons.wikimedia.org/wiki/File:M_6.8_-_5_km_E_of_Uto,_Japan.png
+                  - list [ref=e282]:
+                    - listitem [ref=e283]:
+                      - link "7월 28일" [ref=e284] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/7월_28일
+                      - text: ","
+                      - link "일본" [ref=e285] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/일본
+                      - link "구마모토현" [ref=e286] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/구마모토현
+                      - text: 남부에서
+                      - link [ref=e288] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/2026년_구마모토_지진
+                        - text: 규모 M
+                        - subscript [ref=e289]: ww
+                        - text: 6.8 (M
+                        - subscript [ref=e290]: JMA
+                        - text: 7.1)의 지진
+                      - text: (사진)이 발생하였다.
+                    - listitem [ref=e291]:
+                      - link "7월 24일" [ref=e292] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/7월_24일
+                      - text: ","
+                      - link "덩위" [ref=e294] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/덩위
+                      - text: ","
+                      - link "존 파던" [ref=e296] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/존_파던
+                      - text: ","
+                      - link "제이콥 치머먼" [ref=e298] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/제이콥_치머먼
+                      - text: ","
+                      - link "왕훙" [ref=e300] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/왕훙_(수학자)
+                      - text: 이
+                      - link "필즈상" [ref=e301] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/필즈상
+                      - text: 을 수상했다.
+                    - listitem [ref=e302]:
+                      - link "7월 20일" [ref=e303] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/7월_20일
+                      - text: ","
+                      - link "다니엘 오르테가" [ref=e305] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/다니엘_오르테가
+                      - link "니카라과" [ref=e306] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/니카라과
+                      - text: 대통령이 다음 총선을 무기한 연기한다고 밝히며 더 이상 선거를 열지 않겠다고 발표했다.
+                    - listitem [ref=e307]:
+                      - link "7월 20일" [ref=e308] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/7월_20일
+                      - text: ","
+                      - link "영국 노동당 대표 선거" [ref=e309] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/2026년_영국_노동당_대표_선거
+                      - text: 에 이어
+                      - link "앤디 버넘" [ref=e311] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/앤디_버넘
+                      - text: 이
+                      - link "노동당 대표" [ref=e312] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/영국_노동당_대표
+                      - text: 와
+                      - link "영국 총리" [ref=e313] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/영국_총리
+                      - text: 로서
+                      - link "키어 스타머" [ref=e314] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/키어_스타머
+                      - text: 를 승계하였다.
+                    - listitem [ref=e315]:
+                      - link "7월 19일" [ref=e316] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/7월_19일
+                      - text: ","
+                      - link "카를루스 빌라 노바" [ref=e318] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/카를루스_빌라_노바
+                      - text: 가
+                      - link "상투메 프린시페 대통령" [ref=e319] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/상투메_프린시페_대통령
+                      - text: 으로 재선되었다.
+                  - generic [ref=e320]:
+                    - generic [ref=e321]:
+                      - term [ref=e322]:
+                        - link "진행 중" [ref=e323] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/포털:요즘_화제
+                        - text: ":"
+                      - definition [ref=e324]:
+                        - link "2026년 이란 전쟁" [ref=e325] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/2026년_이란_전쟁
+                        - text: ·
+                      - definition [ref=e326]:
+                        - link "러시아의 우크라이나 침공" [ref=e327] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/러시아의_우크라이나_침공
+                        - text: ·
+                      - definition [ref=e328]:
+                        - link "수단 내전" [ref=e329] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/수단_내전_(2023년~현재)
+                    - generic [ref=e330]:
+                      - term [ref=e331]:
+                        - link "최근 부고" [ref=e332] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/2026년_죽음
+                        - text: ":"
+                      - definition [ref=e333]:
+                        - link "허범욱" [ref=e334] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/허범욱
+                        - text: ·
+                      - definition [ref=e335]:
+                        - link "요하네스 크리슈" [ref=e336] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/요하네스_크리슈
+                        - text: ·
+                      - definition [ref=e337]:
+                        - link "히가시노 게이고" [ref=e338] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/히가시노_게이고
+                        - text: ·
+                      - definition [ref=e339]:
+                        - link "밀란 크니자크" [ref=e340] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/밀란_크니자크
+                        - text: ·
+                      - definition [ref=e341]:
+                        - link "칼리루 트라오레" [ref=e342] [cursor=pointer]:
+                          - /url: https://ko.wikipedia.org/wiki/칼리루_트라오레
+              - generic [ref=e343]:
+                - generic [ref=e344]:
+                  - link "오늘의 역사" [ref=e347] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:오늘의_역사
+                  - generic [ref=e348]:
+                    - link "어제" [ref=e350] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:오늘의_역사/7월_28일
+                    - link "내일" [ref=e353] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:오늘의_역사/7월_30일
+                - generic [ref=e355]:
+                  - figure "IAEA기" [ref=e356]:
+                    - link [ref=e357] [cursor=pointer]:
+                      - /url: https://commons.wikimedia.org/wiki/File:Flag_of_IAEA.svg
+                      - img "IAEA기" [ref=e358]
+                  - paragraph [ref=e359]:
+                    - link "7월 29일" [ref=e361] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/7월_29일
+                  - list [ref=e362]:
+                    - listitem [ref=e363]:
+                      - link "1836년" [ref=e364] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/1836년
+                      - text: "-"
+                      - link "파리" [ref=e365] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/파리_(프랑스)
+                      - text: 의
+                      - link "에투알 개선문" [ref=e367] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/에투알_개선문
+                      - text: 이 준공되다.
+                    - listitem [ref=e368]:
+                      - link "1900년" [ref=e369] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/1900년
+                      - text: "-"
+                      - link "이탈리아 국왕" [ref=e370] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/이탈리아왕
+                      - link "움베르토 1세" [ref=e372] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/움베르토_1세
+                      - text: 가 암살당하다.
+                    - listitem [ref=e373]:
+                      - link "1905년" [ref=e374] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/1905년
+                      - text: "-"
+                      - link "미국" [ref=e375] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/미국
+                      - text: 과
+                      - link "일본 제국" [ref=e376] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/일본_제국
+                      - text: 간에
+                      - link "가쓰라-태프트 밀약" [ref=e378] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/가쓰라-태프트_밀약
+                      - text: 이 맺어지다.
+                    - listitem [ref=e379]:
+                      - link "1957년" [ref=e380] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/1957년
+                      - text: "-"
+                      - link "국제 원자력 기구" [ref=e382] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/국제_원자력_기구
+                      - text: (그림)가 창설되다.
+                    - listitem [ref=e383]:
+                      - link "1981년" [ref=e384] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/1981년
+                      - text: "-"
+                      - link "다이애나 스펜서" [ref=e386] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/웨일스_공작부인_다이애나
+                      - text: 가
+                      - link "웨일스 공 찰스" [ref=e387] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/웨일스_공_찰스
+                      - text: 와 결혼하여 웨일스 공비가 되다.
+                  - generic [ref=e388]:
+                    - text: "다른 날짜:"
+                    - link "7월 28일" [ref=e389] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:오늘의_역사/7월_28일
+                    - text: "- 7월 29일 -"
+                    - link "7월 30일" [ref=e390] [cursor=pointer]:
+                      - /url: https://ko.wikipedia.org/wiki/위키백과:오늘의_역사/7월_30일
+                  - link "더 보기..." [ref=e393] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:오늘의_역사/7월
+              - generic [ref=e394]:
+                - generic [ref=e395]:
+                  - link "알고 계십니까" [ref=e398] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:알고_계십니까/역사
+                  - link "이게 뭔가요?" [ref=e401] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/위키백과:알고_계십니까
+                - generic [ref=e403]:
+                  - figure [ref=e404]:
+                    - link [ref=e405] [cursor=pointer]:
+                      - /url: https://commons.wikimedia.org/wiki/File:%EC%B9%A0%EC%84%B1%EB%8F%84_(%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C_%EC%9C%A0%ED%98%95%EB%AC%B8%ED%99%94%EC%9E%AC_%EC%A0%9C143%ED%98%B8).jpg
+                  - list [ref=e407]:
+                    - listitem [ref=e408]:
+                      - link "충청북도" [ref=e409] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/충청북도
+                      - text: 에는 여성들이
+                      - link "칠성신" [ref=e411] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/칠성신
+                      - text: (그림 사진)에게
+                      - link "백설기" [ref=e412] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/백설기
+                      - text: 와 정화수를 바치며 가족의 번영을 기원하는 풍습이 있습니다.
+                    - listitem [ref=e413]:
+                      - link "코르티스" [ref=e414] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/코르티스
+                      - text: 의 익스텐디드 플레이 《
+                      - link "GREENGREEN" [ref=e416] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/GREENGREEN
+                      - text: 》의 표지에는 멤버들이 연습생 시절 자주 지나가던 다리가 등장합니다.
+                    - listitem [ref=e417]:
+                      - link "안다만 니코바르 제도" [ref=e418] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/안다만_니코바르_제도
+                      - text: 에 주로 서식하는
+                      - link "니코바르비둘기" [ref=e420] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/니코바르비둘기
+                      - text: 는 멸종한
+                      - link "도도" [ref=e421] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/도도
+                      - text: 의 가장 가까운 현생 친척입니다.
+                    - listitem [ref=e422]:
+                      - link "마이클 잭슨" [ref=e423] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/마이클_잭슨
+                      - text: 은 자신의 경호원
+                      - link "빌 브레이" [ref=e425] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/빌_브레이
+                      - text: 에게 '아버지가 되어주어서 고맙다'는 편지를 쓴 적 있습니다.
+                    - listitem [ref=e426]:
+                      - text: 조선의 문신
+                      - link "엄흥도" [ref=e428] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/엄흥도
+                      - text: 는
+                      - link "단종" [ref=e429] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/단종_(조선)
+                      - text: 의 시신을 수습하는 자의 삼족을 멸하겠다는
+                      - link "세조" [ref=e430] [cursor=pointer]:
+                        - /url: https://ko.wikipedia.org/wiki/세조_(조선)
+                      - text: 의 어명에도 불구하고 몰래 단종의 장사를 지냈습니다.
+          - generic [ref=e431]:
+            - link "자매 프로젝트" [ref=e435] [cursor=pointer]:
+              - /url: https://ko.wikipedia.org/wiki/위키백과:자매_프로젝트
+            - generic [ref=e436]:
+              - paragraph [ref=e437]:
+                - text: 위키백과는 비영리 단체인
+                - link "위키미디어 재단" [ref=e438] [cursor=pointer]:
+                  - /url: https://ko.wikipedia.org/wiki/위키미디어_재단
+                - text: 이 운영하고 있습니다. 위키미디어 재단은 그 밖의 다른
+                - link "프로젝트" [ref=e439] [cursor=pointer]:
+                  - /url: https://meta.wikimedia.org/wiki/Complete%20list%20of%20Wikimedia%20projects
+                - text: 도 운영하고 있습니다.
+              - generic [ref=e440]:
+                - generic [ref=e441]:
+                  - link [ref=e444] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/commons:대문
+                    - img "위키미디어 공용" [ref=e445]
+                  - generic [ref=e446]:
+                    - link "위키미디어 공용" [ref=e448] [cursor=pointer]:
+                      - /url: https://commons.wikimedia.org/wiki/대문
+                    - text: 열린 미디어 저장소
+                - generic [ref=e449]:
+                  - link [ref=e452] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/mw:MediaWiki/ko
+                    - img "미디어위키" [ref=e453]
+                  - generic [ref=e454]:
+                    - link "미디어위키" [ref=e456] [cursor=pointer]:
+                      - /url: https://www.mediawiki.org/wiki/MediaWiki/ko
+                    - text: 위키 소프트웨어 개발
+                - generic [ref=e457]:
+                  - link [ref=e460] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/m:대문
+                    - img "메타위키" [ref=e461]
+                  - generic [ref=e462]:
+                    - link "메타위키" [ref=e464] [cursor=pointer]:
+                      - /url: https://meta.wikimedia.org/wiki/대문
+                    - text: 자매 프로젝트 관리
+                - generic [ref=e465]:
+                  - link [ref=e468] [cursor=pointer]:
+                    - /url: "https://ko.wikipedia.org/wiki/b:"
+                    - img "위키책" [ref=e469]
+                  - generic [ref=e470]:
+                    - link "위키책" [ref=e472] [cursor=pointer]:
+                      - /url: https://ko.wikibooks.org/wiki/
+                    - text: 교과서와 참고서
+                - generic [ref=e473]:
+                  - link [ref=e476] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/d:Wikidata:대문
+                    - img "위키데이터" [ref=e477]
+                  - generic [ref=e478]:
+                    - link "위키데이터" [ref=e480] [cursor=pointer]:
+                      - /url: https://www.wikidata.org/wiki/
+                    - text: 열린 지식 베이스
+                - generic [ref=e481]:
+                  - link [ref=e484] [cursor=pointer]:
+                    - /url: "https://ko.wikipedia.org/wiki/wikifunctions:"
+                    - img "위키함수" [ref=e485]
+                  - generic [ref=e486]:
+                    - link "위키함수" [ref=e488] [cursor=pointer]:
+                      - /url: https://www.wikifunctions.org/wiki/
+                    - text: 자유 함수 라이브러리
+                - generic [ref=e489]:
+                  - link [ref=e492] [cursor=pointer]:
+                    - /url: "https://ko.wikipedia.org/wiki/q:"
+                    - img "위키인용집" [ref=e493]
+                  - generic [ref=e494]:
+                    - link "위키인용집" [ref=e496] [cursor=pointer]:
+                      - /url: https://ko.wikiquote.org/wiki/
+                    - text: 인용 모음집
+                - generic [ref=e497]:
+                  - link [ref=e500] [cursor=pointer]:
+                    - /url: "https://ko.wikipedia.org/wiki/s:"
+                    - img "위키문헌" [ref=e501]
+                  - generic [ref=e502]:
+                    - link "위키문헌" [ref=e504] [cursor=pointer]:
+                      - /url: https://ko.wikisource.org/wiki/
+                    - text: 자유 컨텐츠 도서관
+                - generic [ref=e505]:
+                  - link [ref=e508] [cursor=pointer]:
+                    - /url: https://ko.wikipedia.org/wiki/wikispecies:대문
+                    - img "위키생물종" [ref=e509]
+                  - generic [ref=e510]:
+                    - link "위키생물종" [ref=e512] [cursor=pointer]:
+                      - /url: https://species.wikimedia.org/wiki/대문
+                    - text: 생물 분류 도감
+                - generic [ref=e513]:
+                  - link [ref=e516] [cursor=pointer]:
+                    - /url: "https://ko.wikipedia.org/wiki/v:"
+                    - img "위키배움터" [ref=e517]
+                  - generic [ref=e518]:
+                    - link "위키배움터" [ref=e520] [cursor=pointer]:
+                      - /url: https://ko.wikiversity.org/wiki/
+                    - text: 열린 학습 공간
+                - generic [ref=e521]:
+                  - link [ref=e524] [cursor=pointer]:
+                    - /url: "https://ko.wikipedia.org/wiki/voy:"
+                    - img "위키여행" [ref=e525]
+                  - generic [ref=e526]:
+                    - link "위키여행" [ref=e528] [cursor=pointer]:
+                      - /url: https://ko.wikivoyage.org/wiki/
+                    - text: (시험판)열린 여행 가이드
+                - generic [ref=e529]:
+                  - link [ref=e532] [cursor=pointer]:
+                    - /url: "https://ko.wikipedia.org/wiki/wikt:"
+                    - img "위키낱말사전" [ref=e533]
+                  - generic [ref=e534]:
+                    - link "위키낱말사전" [ref=e536] [cursor=pointer]:
+                      - /url: https://ko.wiktionary.org/wiki/
+                    - text: 낱말과 관용구
+          - link "위키백과 언어 전체 목록" [ref=e541] [cursor=pointer]:
+            - /url: https://meta.wikimedia.org/wiki/List_of_Wikipedias/ko
+        - generic [ref=e542]:
+          - button "49개 언어" [ref=e543] [cursor=pointer]
+          - generic [ref=e544]: 49개 언어
+    - contentinfo [ref=e548]:
+      - list [ref=e549]:
+        - listitem [ref=e550]:
+          - text: 이 문서는
+          - link "Parsoid" [ref=e551] [cursor=pointer]:
+            - /url: https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid
+          - text: 로 렌더링되었습니다.
+        - listitem [ref=e552]:
+          - text: 모든 문서는
+          - link "크리에이티브 커먼즈 저작자표시-동일조건변경허락 4.0" [ref=e553] [cursor=pointer]:
+            - /url: //creativecommons.org/licenses/by-sa/4.0/deed.ko
+          - text: 에 따라 사용할 수 있으며, 추가적인 조건이 적용될 수 있습니다. 자세한 내용은
+          - link "이용 약관" [ref=e554] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use/ko
+          - text: 을 참고하십시오.Wikipedia®는 미국 및 다른 국가에 등록되어 있는
+          - link "Wikimedia Foundation, Inc." [ref=e555] [cursor=pointer]:
+            - /url: https://www.wikimediafoundation.org
+          - text: 소유의 등록 상표입니다.
+      - list:
+        - listitem [ref=e556]:
+          - link "개인정보보호정책" [ref=e557] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+        - listitem [ref=e558]:
+          - link "위키백과 소개" [ref=e559] [cursor=pointer]:
+            - /url: /wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%86%8C%EA%B0%9C
+        - listitem [ref=e560]:
+          - link "면책 조항" [ref=e561] [cursor=pointer]:
+            - /url: /wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%A9%B4%EC%B1%85_%EC%A1%B0%ED%95%AD
+        - listitem [ref=e562]:
+          - link "행동 강령" [ref=e563] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct
+        - listitem [ref=e564]:
+          - link "개발자" [ref=e565] [cursor=pointer]:
+            - /url: https://developer.wikimedia.org
+        - listitem [ref=e566]:
+          - link "통계" [ref=e567] [cursor=pointer]:
+            - /url: https://stats.wikimedia.org/#/ko.wikipedia.org
+        - listitem [ref=e568]:
+          - link "쿠키 정책" [ref=e569] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement
+        - listitem [ref=e570]:
+          - link "모바일 보기" [ref=e571] [cursor=pointer]:
+            - /url: //ko.wikipedia.org/w/index.php?title=%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EB%8C%80%EB%AC%B8&mobileaction=toggle_view_mobile
+      - list [ref=e572]:
+        - listitem [ref=e573]:
+          - link [ref=e574] [cursor=pointer]:
+            - /url: https://www.wikimedia.org/
+            - img "Wikimedia Foundation" [ref=e576]
+        - listitem [ref=e577]:
+          - link [ref=e578] [cursor=pointer]:
+            - /url: https://www.mediawiki.org/
+            - img "Powered by MediaWiki" [ref=e580]
+  - generic [ref=e581]:
+    - list

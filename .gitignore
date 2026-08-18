@@ -8,3 +8,6 @@ day3.pdf
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# API 키 등 비밀 값 (공유하지 않음)
+.env

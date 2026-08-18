@@ -1,0 +1,108 @@
+- generic [ref=e2]:
+  - paragraph [ref=e3]:
+    - generic [ref=e4]: 연습용 화면 - 아직 여기서 일을 시킬 수는 없습니다.
+    - generic [ref=e5]: 움직이는 것은 미리 넣어둔 결과를 순서대로 보여주는 것입니다. 담당자를 실제로 부르는 건 다음 주에 붙입니다.
+  - heading "회의록 처리팀 사무실" [level=1] [ref=e6]
+  - paragraph [ref=e7]: 평소에는 네 명 다 자리에 앉아 있습니다. 단추를 누르면 재료가 첫 칸부터 흘러가고, 서류를 받은 담당자만 자세를 세우고 일합니다.
+  - generic [ref=e8]:
+    - button "한 바퀴 돌리기" [ref=e9] [cursor=pointer]
+    - button "처음으로" [ref=e10] [cursor=pointer]
+    - generic [ref=e11]: 대기 중 - 모두 자리에 앉아 있고, 재료는 재료함에 있습니다
+  - generic [ref=e15]:
+    - generic [ref=e16]: 재료함
+    - generic [ref=e23]:
+      - generic [ref=e27]:
+        - text: 모으미
+        - generic [ref=e28]: 앉아 있음
+      - generic [ref=e29]: 일하는 중...
+      - generic [ref=e53]:
+        - generic [ref=e54]: collect
+        - generic [ref=e55]: 회의록 원문에서 개요와 발언만 골라 모은다
+        - generic [ref=e56]: "맡은 사람 : 최유라"
+        - generic [ref=e57]:
+          - generic [ref=e58]: 파일
+          - generic [ref=e59]: 결과 있음
+          - generic [ref=e60]: collect/result.md
+        - generic [ref=e61]:
+          - generic [ref=e62]: 진행
+          - generic [ref=e63]: 대기 중
+        - generic [ref=e65]: 판단 기준발언인지 잡담인지 — 안건과 무관하면 버립니다.
+    - generic [ref=e69]:
+      - generic [ref=e73]:
+        - text: 간추리
+        - generic [ref=e74]: 앉아 있음
+      - generic [ref=e75]: 일하는 중...
+      - generic [ref=e99]:
+        - generic [ref=e100]: summarize
+        - generic [ref=e101]: 결정된 것만 골라 핵심 세 줄과 할 일로 줄인다
+        - generic [ref=e102]: "맡은 사람 : 최유라"
+        - generic [ref=e103]:
+          - generic [ref=e104]: 파일
+          - generic [ref=e105]: 결과 있음
+          - generic [ref=e106]: summarize/result.md
+        - generic [ref=e107]:
+          - generic [ref=e108]: 진행
+          - generic [ref=e109]: 대기 중
+        - generic [ref=e111]: 판단 기준결정인지 논의인지 — 결정된 것만 핵심 세 줄에 올립니다.
+    - generic [ref=e115]:
+      - generic [ref=e119]:
+        - text: 꼼꼼이
+        - generic [ref=e120]: 앉아 있음
+      - generic [ref=e121]: 일하는 중...
+      - generic [ref=e145]:
+        - generic [ref=e146]: verify
+        - generic [ref=e147]: 항목마다 통과와 반려를 가른다
+        - generic [ref=e148]: "맡은 사람 : 최유라"
+        - generic [ref=e149]:
+          - generic [ref=e150]: 파일
+          - generic [ref=e151]: 결과 있음
+          - generic [ref=e152]: verify/result.md
+        - generic [ref=e153]:
+          - generic [ref=e154]: 진행
+          - generic [ref=e155]: 대기 중
+        - generic [ref=e157]: 판단 기준담당자가 없으면 반려 · 기한이 없으면 반려 · 원문에 근거 없는 수치는 반려.
+    - generic [ref=e161]:
+      - generic [ref=e165]:
+        - text: 마무리
+        - generic [ref=e166]: 앉아 있음
+      - generic [ref=e167]: 일하는 중...
+      - generic [ref=e191]:
+        - generic [ref=e192]: report
+        - generic [ref=e193]: 통과한 것만 모아 보고서를 만든다
+        - generic [ref=e194]: "맡은 사람 : 최유라"
+        - generic [ref=e195]:
+          - generic [ref=e196]: 파일
+          - generic [ref=e197]: 결과 있음
+          - generic [ref=e198]: report/result.md
+        - generic [ref=e199]:
+          - generic [ref=e200]: 진행
+          - generic [ref=e201]: 대기 중
+        - generic [ref=e203]: 판단 기준확인된 수치인지 — 미확정 값은 올리지 않습니다.
+    - generic [ref=e207]: 결과함
+  - generic [ref=e211]: 아직 돌리지 않았습니다. "한 바퀴 돌리기"를 누르면 칸마다 받은 것 / 내놓은 것 / 넘어갔는지가 여기에 쌓입니다.
+  - generic [ref=e212]:
+    - paragraph [ref=e213]: 이 화면에 대해
+    - list [ref=e214]:
+      - listitem [ref=e215]: 명패의 부르는 이름과 카드 맨 아래 판단 기준을 나란히 보세요. 이름이 꼼꼼해서 꼼꼼한 게 아니라, 지시문에 그렇게 적혀 있어서 그렇게 동작합니다.
+      - listitem [ref=e216]:
+        - text: 이름·하는 일·맡은 사람은
+        - code [ref=e217]: team.md
+        - text: 에서, 판단 기준은
+        - code [ref=e218]: .claude/agents/
+        - text: 의 각 정의 파일에서, 받은 것·내놓은 것은 각 칸 폴더의
+        - code [ref=e219]: result.md
+        - text: 에서 그대로 가져왔습니다.
+      - listitem [ref=e220]:
+        - text: 배지는 두 가지입니다. 파일은 그 칸 폴더에
+        - code [ref=e221]: result.md
+        - text: 가 있는지(결과 있음 / 아직 없음), 진행은 지금 돌리는 흐름이 어디까지 왔는지(대기 중 / 일하는 중 / 완료)입니다. 파일 배지는 단추를 눌러도 바뀌지 않습니다.
+      - listitem [ref=e222]:
+        - text: 파일 배지는 화면을 만든 시점에 폴더를 확인한 값입니다. 한 장짜리 화면은 폴더를 직접 못 읽으니, 파일이 생기거나 없어지면
+        - code [ref=e223]: office.html
+        - text: 안
+        - code [ref=e224]: STATIONS
+        - text: 표의
+        - code [ref=e225]: hasResult
+        - text: 를 고쳐야 합니다.
+      - listitem [ref=e226]: 움직임은 미리 넣어둔 결과를 순서대로 보여주는 것입니다. 이 화면이 담당자를 실제로 부르지는 않습니다.
+      - listitem [ref=e227]: 그림은 인터넷에서 받아오지 않고 이 파일 안에 픽셀로 직접 그렸습니다. 인터넷이 없어도 그대로 뜹니다.

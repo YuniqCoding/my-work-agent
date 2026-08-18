@@ -1,0 +1,608 @@
+- generic [active] [ref=f4e1]:
+  - generic:
+    - generic:
+      - link "주요 콘텐츠로 이동" [ref=f4e2] [cursor=pointer]
+      - link "접근성 도움말" [ref=f4e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=ko
+  - generic [ref=f4e8]:
+    - search [ref=f4e9]:
+      - generic [ref=f4e11]:
+        - link "Google 홈페이지로 이동" [ref=f4e13] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=ko&sa=X&ved=0ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQPAgI
+        - generic [ref=f4e21]:
+          - generic [ref=f4e22]:
+            - combobox "검색" [ref=f4e25]: AI 에이전트 AI 에이전트
+            - generic [ref=f4e26]:
+              - button "지우기" [ref=f4e28] [cursor=pointer]
+              - generic [ref=f4e33]:
+                - button "입력 도구" [ref=f4e34] [cursor=pointer]
+                - button "음성 검색" [ref=f4e38] [cursor=pointer]
+                - button "이미지로 검색" [ref=f4e41] [cursor=pointer]
+          - button "검색" [ref=f4e44] [cursor=pointer]
+    - generic [ref=f4e49]:
+      - button "설정" [ref=f4e51] [cursor=pointer]
+      - button "공유" [ref=f4e57] [cursor=pointer]
+      - generic [ref=f4e63]:
+        - button "Google 앱" [ref=f4e65] [cursor=pointer]
+        - link "로그인" [ref=f4e70] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=ko&passive=true&continue=https://www.google.com/search%3Fq%3DAI%2B%25EC%2597%2590%25EC%259D%25B4%25EC%25A0%2584%25ED%258A%25B8%26sei%3DcHhpas3NC8Wj2roP4pSCoQQ&ec=futura_srp_og_si_72236_p
+  - generic [ref=f4e72]:
+    - navigation [ref=f4e78]:
+      - generic [ref=f4e84]:
+        - list [ref=f4e85]:
+          - listitem [ref=f4e86]:
+            - link "AI 모드" [ref=f4e89] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&udm=50&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlVQYQpI51mkMyOvYiIrD3yCP_B0Qrt_JW1x0UTaew0Zbn0XoJ_IDtYcJvg9jumANX4BnOfVt5ndre_JHtjmJlU7aWvfOA&aep=1&ntc=1&cs=0&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ2J8OegQIHRAD
+          - listitem [ref=f4e93]:
+            - link "전체" [disabled] [ref=f4e94]
+          - listitem [ref=f4e97]:
+            - link "이미지" [ref=f4e98] [cursor=pointer]:
+              - /url: /search?sca_esv=77821bc6db13ead3&udm=2&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlVQYQpI51mkMyOvYiIrD3yCP_B0Qrt_JW1x0UTaew0Zbn0XoJ_IDtYcJvg9jumANX4BnOfVt5ndre_JHtjmJlU7aWvfOA&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQtKgLegQIIxAB
+          - listitem [ref=f4e101]:
+            - link "동영상" [ref=f4e102] [cursor=pointer]:
+              - /url: /search?sca_esv=77821bc6db13ead3&udm=7&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlVQYQpI51mkMyOvYiIrD3yCP_B0Qrt_JW1x0UTaew0Zbn0XoJ_IDtYcJvg9jumANX4BnOfVt5ndre_JHtjmJlU7aWvfOA&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQtKgLegQIIBAB
+          - listitem [ref=f4e105]:
+            - link "뉴스" [ref=f4e106] [cursor=pointer]:
+              - /url: /search?sca_esv=77821bc6db13ead3&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&tbm=nws&source=lnms&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlVQYQpI51mkMyOvYiIrD3yCP_B0Qrt_JW1x0UTaew0Zbn0XoJ_IDtYcJvg9jumANX4BnOfVt5ndre_JHtjmJlU7aWvfOA&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ0pQJegQIIRAB
+          - listitem [ref=f4e109]:
+            - link "쇼핑" [ref=f4e110] [cursor=pointer]:
+              - /url: /search?sca_esv=77821bc6db13ead3&udm=28&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlVQYQpI51mkMyOvYiIrD3yCP_B0Qrt_JW1x0UTaew0Zbn0XoJ_IDtYcJvg9jumANX4BnOfVt5ndre_JHtjmJlU7aWvfOA&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&ved=1t:220175&ictx=111
+          - listitem [ref=f4e113]:
+            - link "짧은 동영상" [ref=f4e114] [cursor=pointer]:
+              - /url: /search?sca_esv=77821bc6db13ead3&udm=39&fbs=ABfTbFUgt-aXEFkBhPo84x72c1XoLHFs6TcISYM3FayWAWWA7x3ZDrzG9CGSPZ4zI2S4lLgTjQBjLg-w7evwgS4TepviScjIPAMtEaxTh0S1yu9k4UrcQJCgXwHMeBfgxr7xNlVQYQpI51mkMyOvYiIrD3yCP_B0Qrt_JW1x0UTaew0Zbn0XoJ_IDtYcJvg9jumANX4BnOfVt5ndre_JHtjmJlU7aWvfOA&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQs6gLegQIHhAB
+          - listitem [ref=f4e117]:
+            - button [ref=f4e118] [cursor=pointer]:
+              - generic "필터 더보기" [ref=f4e119]: 더보기
+        - button "도구" [ref=f4e126] [cursor=pointer]
+    - heading "검색결과" [level=1] [ref=f4e134]
+    - generic [ref=f4e142]:
+      - generic [ref=f4e156]:
+        - generic [ref=f4e158]:
+          - generic [ref=f4e160]:
+            - heading "AI 개요" [level=2] [ref=f4e164]
+            - button "검색결과에 관한 정보" [ref=f4e168]
+          - generic [ref=f4e188]:
+            - generic [ref=f4e190]:
+              - generic [ref=f4e191]:
+                - text: AI 에이전트는
+                - mark [ref=f4e192]: 사용자를 대신해 목표를 세우고, 추론하며, 외부 도구를 자율적으로 사용해 복잡한 작업을 수행하는 지능형 소프트웨어 시스템
+                - text: 입니다. 핵심 요소로는
+                - strong [ref=f4e193]: 자율성
+                - text: ","
+                - strong [ref=f4e194]: 계획 수립
+                - text: ","
+                - strong [ref=f4e195]: 도구 활용
+                - text: 이 있습니다.
+                - generic [ref=f4e197]:
+                  - link "Google Cloud 외 2개 - 관련 링크 보기" [ref=f4e198] [cursor=pointer]:
+                    - /url: https://cloud.google.com/discover/what-are-ai-agents?hl=ko
+                  - button "Google Cloud 외 2개 - 관련 링크 보기" [ref=f4e199] [cursor=pointer]:
+                    - generic [ref=f4e201]:
+                      - generic [ref=f4e202]: Google Cloud
+                      - generic [ref=f4e203]: "+2"
+              - generic [ref=f4e209]:
+                - generic [ref=f4e210]: "AI 에이전트의 작동 원리와 기초 개념에 대해 쉽게 설명해 주는 영상입니다:"
+                - generic [ref=f4e212]:
+                  - button "서울대학교 산업공학과 DSBA 연구실님이 YouTube에 게시한 [DSBA Study] Agent AI 1주차 - AI 에이전트의 기초 개념과 정의 (1). Google에서 재생" [ref=f4e216] [cursor=pointer]:
+                    - generic [ref=f4e217]:
+                      - img "관련 동영상 썸네일" [ref=f4e218]
+                      - generic [ref=f4e219]: 5m
+                  - 'link "[DSBA Study] Agent AI 1주차 - AI 에이전트의 기초 개념과 정의 (1) 조회수: 8.9천 · 6개월 전 YouTube · 서울대학교 산업공학과 DSBA 연구실" [ref=f4e231] [cursor=pointer]':
+                    - /url: https://www.youtube.com/watch?v=IgFhW3Hn4bU&t=34
+                    - generic [ref=f4e232]:
+                      - generic [ref=f4e233]: "[DSBA Study] Agent AI 1주차 - AI 에이전트의 기초 개념과 정의 (1)"
+                      - generic [ref=f4e234]:
+                        - generic [ref=f4e235]: "조회수: 8.9천"
+                        - text: · 6개월 전
+                      - generic [ref=f4e236]: YouTube · 서울대학교 산업공학과 DSBA 연구실
+              - heading [level=3] [ref=f4e240]: 주요 특징
+              - list [ref=f4e241]:
+                - listitem [ref=f4e243]:
+                  - generic [ref=f4e244]:
+                    - strong [ref=f4e245]: 자율성
+                    - text: ": 인간의 지속적인 개입 없이 스스로 판단하고 행동합니다."
+                - listitem [ref=f4e247]:
+                  - generic [ref=f4e248]:
+                    - strong [ref=f4e249]: 계획 및 추론
+                    - text: ": 큰 목표를 작은 단위로 쪼개고 순서를 정합니다."
+                - listitem [ref=f4e251]:
+                  - generic [ref=f4e252]:
+                    - strong [ref=f4e253]: 도구 연동
+                    - text: ": API나 데이터베이스 등을 활용해 실제 작업을 실행합니다."
+                  - generic [ref=f4e255]:
+                    - link [ref=f4e256] [cursor=pointer]:
+                      - /url: https://www.samsungsds.com/kr/insights/what-are-ai-agents.html
+                    - button [ref=f4e257] [cursor=pointer]:
+                      - generic [ref=f4e259]:
+                        - generic [ref=f4e260]: Samsung SDS America
+                        - generic [ref=f4e261]: "+2"
+              - heading [level=3] [ref=f4e267]: 주요 유형
+              - list [ref=f4e268]:
+                - listitem [ref=f4e270]:
+                  - generic [ref=f4e271]:
+                    - strong [ref=f4e272]: 웹 에이전트
+                    - text: ": 웹서핑이나 자료 조사 등 가벼운 다단계 작업을 처리합니다."
+                - listitem [ref=f4e274]:
+                  - generic [ref=f4e275]:
+                    - strong [ref=f4e276]: 코딩 에이전트
+                    - text: ": 컴퓨터 유즈(Computer Use) 기술을 통해 파일, 앱, 문서 등을 직접 다룹니다."
+                - listitem [ref=f4e278]:
+                  - generic [ref=f4e279]:
+                    - strong [ref=f4e280]: 멀티 에이전트
+                    - text: ": 여러 에이전트가 협력해 복잡한 워크플로를 조정합니다."
+                  - generic [ref=f4e283]:
+                    - link [ref=f4e284] [cursor=pointer]:
+                      - /url: https://cloud.google.com/discover/what-are-ai-agents?hl=ko
+                    - button [ref=f4e285] [cursor=pointer]:
+                      - generic [ref=f4e287]:
+                        - generic [ref=f4e288]: Google Cloud
+                        - generic [ref=f4e289]: "+1"
+              - generic [ref=f4e296]:
+                - generic [ref=f4e297]: AI 에이전트에 대해 어떤 점이 더 궁금하신가요?
+                - list [ref=f4e298]:
+                  - listitem [ref=f4e299]:
+                    - generic [ref=f4e300]:
+                      - text: 특정
+                      - strong [ref=f4e301]: AI 에이전트 서비스
+                      - text: "(예: Claude Code, Manus 등)"
+                  - listitem [ref=f4e302]:
+                    - generic [ref=f4e303]:
+                      - text: 에이전트
+                      - strong [ref=f4e304]: 구축 및 활용 방법
+                  - listitem [ref=f4e305]:
+                    - generic [ref=f4e306]:
+                      - text: 비즈니스
+                      - strong [ref=f4e307]: 적용 사례
+                - generic [ref=f4e308]: 원하시는 방향을 알려주세요.
+            - generic [ref=f4e312]:
+              - generic [ref=f4e314]:
+                - button [ref=f4e315] [cursor=pointer]:
+                  - generic [ref=f4e323]: 사이트 7개
+                - button [ref=f4e329] [cursor=pointer]
+              - list [ref=f4e334]:
+                - listitem [ref=f4e335]:
+                  - generic [ref=f4e336]:
+                    - link [ref=f4e337] [cursor=pointer]:
+                      - /url: https://cloud.google.com/discover/what-are-ai-agents?hl=ko
+                    - generic [ref=f4e338]:
+                      - generic [ref=f4e340]:
+                        - generic [ref=f4e341]: AI 에이전트란 무엇인가요? 정의, 예시, 유형 | Google Cloud
+                        - generic [ref=f4e342]: AI 에이전트란 무엇인가요? 정의, 예시, 유형 | Google Cloud. ... * 주제 * AI 에이전...
+                      - generic [ref=f4e345]:
+                        - generic [ref=f4e348]: Google Cloud
+                        - button [ref=f4e354] [cursor=pointer]
+              - button [ref=f4e360] [cursor=pointer]:
+                - generic [ref=f4e361]: 모두 표시
+        - button "AI 개요 더보기" [ref=f4e365]:
+          - generic [ref=f4e366] [cursor=pointer]: 더보기
+      - main [ref=f4e373]:
+        - generic [ref=f4e377]:
+          - region "광고" [ref=f4e381]:
+            - generic [ref=f4e382]:
+              - 'heading "광고: 검색 결과" [level=2] [ref=f4e389]'
+              - generic [ref=f4e390]:
+                - generic [ref=f4e397]:
+                  - generic [ref=f4e402]:
+                    - generic [ref=f4e403]:
+                      - link "비즈니스 맞춤 AI - 워크플로우를 이해하는 AI - 모든 팀에서 이용하는 AI SAP https://www.sap.com" [ref=f4e404] [cursor=pointer]:
+                        - /url: https://www.sap.com/korea/products/artificial-intelligence.html
+                        - heading "비즈니스 맞춤 AI - 워크플로우를 이해하는 AI - 모든 팀에서 이용하는 AI" [level=3] [ref=f4e405]
+                        - generic [ref=f4e411]:
+                          - generic [ref=f4e412]: SAP
+                          - generic [ref=f4e414]: https://www.sap.com
+                      - button "이 광고가 표시된 이유" [ref=f4e417] [cursor=pointer]
+                    - generic [ref=f4e424]:
+                      - text: SAP의
+                      - emphasis [ref=f4e425]: AI 에이전트
+                      - text: 로 의사결정을 강화하고 혁신적인 성과를 실현하세요. 모든 팀, 업무, 워크플로우를 연결하는 지능형
+                      - emphasis [ref=f4e426]: AI
+                      - text: 로 실질적 성과를 창출하세요. 협업형
+                      - emphasis [ref=f4e427]: AI 에이전트
+                      - text: .
+                      - emphasis [ref=f4e428]: AI
+                      - text: 기반 인사이트. 실시간 분석.
+                    - generic [ref=f4e429]:
+                      - link "ERP란 무엇인가요?" [ref=f4e432] [cursor=pointer]:
+                        - /url: https://www.sap.com/korea/resources/what-is-erp?sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQwgUoAXoECBIQEA
+                      - link "AI 기반 운영 민첩성" [ref=f4e439] [cursor=pointer]:
+                        - /url: https://www.sap.com/korea/products/spend-management.html?sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQwgUoA3oECBIQEg
+                  - generic [ref=f4e449]:
+                    - generic [ref=f4e450]:
+                      - link "AI 에이전트가 대체 뭐죠? 개념부터 사례까지 - 한빛 hanbit.co.kr https://www.hanbit.co.kr" [ref=f4e451] [cursor=pointer]:
+                        - /url: https://m.hanbit.co.kr/channel/view.html?cmscode=CMS4343155459
+                        - heading "AI 에이전트가 대체 뭐죠? 개념부터 사례까지 - 한빛" [level=3] [ref=f4e452]
+                        - generic [ref=f4e458]:
+                          - generic [ref=f4e459]: hanbit.co.kr
+                          - generic [ref=f4e461]: https://www.hanbit.co.kr
+                      - button "이 광고가 표시된 이유" [ref=f4e464] [cursor=pointer]
+                    - generic [ref=f4e471]:
+                      - text: 인공지능,
+                      - emphasis [ref=f4e472]: AI
+                      - text: 이야기를 하다보면 ‘
+                      - emphasis [ref=f4e473]: 에이전트
+                      - text: ’라는 연결 단어가 자주 등장합니다. 트렌드가 너무 빠르네요.
+                      - emphasis [ref=f4e474]: AI
+                      - text: 조금 이해했다치면
+                      - emphasis [ref=f4e475]: 에이전트
+                      - text: ", 에이전틱, 할루시네이션, 컨텍스트, 오픈클로, MCP, A2A… 등등등."
+                      - emphasis [ref=f4e476]: AI
+                      - text: 와 연결해서 사용하...
+                  - generic [ref=f4e481]:
+                    - generic [ref=f4e482]:
+                      - link "기업용 AI 에이전트 설계법 pages.dataiku.com https://pages.dataiku.com" [ref=f4e483] [cursor=pointer]:
+                        - /url: https://pages.dataiku.com/7-career-making-ai-decisions-for-cios-in-2026-kr
+                        - heading "기업용 AI 에이전트 설계법" [level=3] [ref=f4e484]
+                        - generic [ref=f4e490]:
+                          - generic [ref=f4e491]: pages.dataiku.com
+                          - generic [ref=f4e493]: https://pages.dataiku.com
+                      - button "이 광고가 표시된 이유" [ref=f4e496] [cursor=pointer]
+                    - generic [ref=f4e503]:
+                      - emphasis [ref=f4e504]: AI
+                      - text: 책임 총괄자로 진화하라 — 실험을 넘어 성과로,
+                      - emphasis [ref=f4e505]: AI
+                      - text: 책임 총괄자로 거듭나기 위한 리더십 가이드. 투명한 모니터링과 거버넌스! Dataiku로
+                      - emphasis [ref=f4e506]: 에이전트
+                      - text: 책임성을 입증하세요. 생성형
+                      - emphasis [ref=f4e507]: AI
+                      - text: 전략 준비.
+                      - emphasis [ref=f4e508]: AI
+                      - text: 전략 트렌드 확인. 생성형
+                      - emphasis [ref=f4e509]: AI
+                      - text: 인사이트.
+                      - emphasis [ref=f4e510]: AI
+                      - text: 전략의 미래 확인. 생성형
+                      - emphasis [ref=f4e511]: AI
+                      - text: 트렌드 확인. 생성형
+                      - emphasis [ref=f4e512]: AI
+                      - text: 의 미래 준비.
+                  - generic [ref=f4e517]:
+                    - generic [ref=f4e518]:
+                      - link "일상 속 AI 에이전트 ChatGPT https://www.chatgpt.com › 회원가입" [ref=f4e519] [cursor=pointer]:
+                        - /url: https://chatgpt.com/
+                        - heading "일상 속 AI 에이전트" [level=3] [ref=f4e520]
+                        - generic [ref=f4e526]:
+                          - generic [ref=f4e527]: ChatGPT
+                          - generic [ref=f4e529]: https://www.chatgpt.com › 회원가입
+                      - button "이 광고가 표시된 이유" [ref=f4e532] [cursor=pointer]
+                    - generic [ref=f4e539]:
+                      - text: 자유로운
+                      - emphasis [ref=f4e540]: AI
+                      - text: 입력, 대화, 사용 — ChatGPT로 가능성의 세계를 발견하세요. 사용하기 쉽고, 언제 어디서나 이용 가능합니다. 공식...
+                - 'button "광고: 검색 결과 숨기기" [ref=f4e542] [cursor=pointer]':
+                  - separator [ref=f4e543]
+          - generic [ref=f4e549]:
+            - generic [ref=f4e552]:
+              - heading "웹 검색결과" [level=2] [ref=f4e553]
+              - generic [ref=f4e554]:
+                - generic [ref=f4e557]:
+                  - link "AI 에이전트란 무엇인가요? 정의, 예시, 유형 Google Cloud https://cloud.google.com › discover › what-are-ai-agents" [ref=f4e559] [cursor=pointer]:
+                    - /url: https://cloud.google.com/discover/what-are-ai-agents?hl=ko
+                    - heading "AI 에이전트란 무엇인가요? 정의, 예시, 유형" [level=3] [ref=f4e560]
+                    - generic [ref=f4e566]:
+                      - generic [ref=f4e567]: Google Cloud
+                      - generic [ref=f4e569]: https://cloud.google.com › discover › what-are-ai-agents
+                  - button "검색결과에 관한 정보" [ref=f4e573] [cursor=pointer]
+                - generic [ref=f4e579]:
+                  - generic [ref=f4e580]: 2026. 4. 2. —
+                  - generic [ref=f4e581]:
+                    - text: AI 에이전트는
+                    - emphasis [ref=f4e582]: AI를 사용해 사용자를 대신하여 목표를 추구하고 태스크를 완료하는 소프트웨어 시스템
+                    - text: 입니다. AI 에이전트는 추론, 계획, 기억이 가능하며 ...
+            - generic [ref=f4e586]:
+              - generic [ref=f4e589]:
+                - 'link "지금 진짜 쓸 만한 AI 에이전트 10가지 총정리(1) : 웹 - 요즘IT 요즘IT https://yozm.wishket.com › magazine › detail" [ref=f4e591] [cursor=pointer]':
+                  - /url: https://yozm.wishket.com/magazine/detail/3786/
+                  - 'heading "지금 진짜 쓸 만한 AI 에이전트 10가지 총정리(1) : 웹 - 요즘IT" [level=3] [ref=f4e592]'
+                  - generic [ref=f4e598]:
+                    - generic [ref=f4e599]: 요즘IT
+                    - generic [ref=f4e601]: https://yozm.wishket.com › magazine › detail
+                - button "검색결과에 관한 정보" [ref=f4e605] [cursor=pointer]
+              - generic [ref=f4e612]:
+                - emphasis [ref=f4e613]: AI 에이전트
+                - text: 를 권한 기준으로 웹·코딩·자율로 나누고 Manus·Claude Code·Codex 등 10종을 분류한 가이드입니다.
+            - generic [ref=f4e617]:
+              - generic [ref=f4e620]:
+                - link "AI 에이전트란 무엇인가요? 유형 & 사용 사례 Databricks https://www.databricks.com › ... › 데이터 + AI 기반" [ref=f4e622] [cursor=pointer]:
+                  - /url: https://www.databricks.com/kr/blog/what-are-ai-agents
+                  - heading "AI 에이전트란 무엇인가요? 유형 & 사용 사례" [level=3] [ref=f4e623]
+                  - generic [ref=f4e629]:
+                    - generic [ref=f4e630]: Databricks
+                    - generic [ref=f4e632]: https://www.databricks.com › ... › 데이터 + AI 기반
+                - button "검색결과에 관한 정보" [ref=f4e636] [cursor=pointer]
+              - generic [ref=f4e643]:
+                - text: AI 에이전트는
+                - emphasis [ref=f4e644]: 사용자가 작업을 자동화하고 정확성과 의사 결정을 개선하도록 도움
+                - text: 으로써 산업에 혁신을 일으키고 있습니다. 에이전트는 GPT와 같은 기존 데이터 저장소를 ...
+            - generic [ref=f4e648]:
+              - generic [ref=f4e651]:
+                - link "AI 에이전트 종류 완벽정리 5가지 유형부터 실무형 분류까지 한국딥러닝 https://www.koreadeep.com › blog › ai-agent-types" [ref=f4e653] [cursor=pointer]:
+                  - /url: https://www.koreadeep.com/blog/ai-agent-types
+                  - heading "AI 에이전트 종류 완벽정리 5가지 유형부터 실무형 분류까지" [level=3] [ref=f4e654]
+                  - generic [ref=f4e660]:
+                    - generic [ref=f4e661]: 한국딥러닝
+                    - generic [ref=f4e663]: https://www.koreadeep.com › blog › ai-agent-types
+                - button "검색결과에 관한 정보" [ref=f4e667] [cursor=pointer]
+              - generic [ref=f4e673]:
+                - generic [ref=f4e674]: 2026. 6. 16. —
+                - generic [ref=f4e675]:
+                  - emphasis [ref=f4e676]: AI 에이전트
+                  - text: 종류를 전통 5가지 유형(단순반사·모델기반·목표기반·유용성·학습형)부터 실무형 분류(웹·코딩·자율)까지 한 번에 정리했습니다. 챗봇과의 ...
+            - generic [ref=f4e682]:
+              - generic [ref=f4e683]:
+                - heading "관련 제품 및 서비스 찾기" [level=2] [ref=f4e685]
+                - button "출처 정보" [ref=f4e688] [cursor=pointer]
+              - list [ref=f4e693]:
+                - listitem [ref=f4e694]:
+                  - link "AI 에이전트 추천" [ref=f4e695] [cursor=pointer]:
+                    - /url: http://www.google.com/search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EC%B6%94%EC%B2%9C&mrq=1&mrqri=0&mrqei=cHhpaveLGPKA2roPseKPuQs&mrqrs=1&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQyO0OKAB6BAheEAU
+                - listitem [ref=f4e701]:
+                  - link "AI 에이전트 플랫폼" [ref=f4e702] [cursor=pointer]:
+                    - /url: http://www.google.com/search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%ED%94%8C%EB%9E%AB%ED%8F%BC&mrq=1&mrqri=1&mrqei=cHhpaveLGPKA2roPseKPuQs&mrqrs=1&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQyO0OKAF6BAheEAY
+                - listitem [ref=f4e708]:
+                  - link "AI 에이전트 자동화" [ref=f4e709] [cursor=pointer]:
+                    - /url: http://www.google.com/search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EC%9E%90%EB%8F%99%ED%99%94&mrq=1&mrqri=2&mrqei=cHhpaveLGPKA2roPseKPuQs&mrqrs=1&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQyO0OKAJ6BAheEAc
+                - listitem [ref=f4e715]:
+                  - link "AI 에이전트 툴" [ref=f4e716] [cursor=pointer]:
+                    - /url: http://www.google.com/search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%ED%88%B4&mrq=1&mrqri=3&mrqei=cHhpaveLGPKA2roPseKPuQs&mrqrs=1&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQyO0OKAN6BAheEAg
+                - listitem [ref=f4e722]:
+                  - link "AI 에이전트 서비스" [ref=f4e723] [cursor=pointer]:
+                    - /url: http://www.google.com/search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EC%84%9C%EB%B9%84%EC%8A%A4&mrq=1&mrqri=4&mrqei=cHhpaveLGPKA2roPseKPuQs&mrqrs=1&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQyO0OKAR6BAheEAk
+                - listitem [ref=f4e729]:
+                  - link "AI 에이전트 개발" [ref=f4e730] [cursor=pointer]:
+                    - /url: http://www.google.com/search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EA%B0%9C%EB%B0%9C&mrq=1&mrqri=5&mrqei=cHhpaveLGPKA2roPseKPuQs&mrqrs=1&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQyO0OKAV6BAheEAo
+              - generic [ref=f4e736]: 이러한 검색을 통해 광고주가 제공하는 관련 혜택을 찾을 수 있습니다.
+            - generic [ref=f4e743]:
+              - heading "관련 질문" [level=2] [ref=f4e745]
+              - generic [ref=f4e746]:
+                - button "에이전트 AI와 AI 에이전트 차이?" [ref=f4e752] [cursor=pointer]
+                - button "AI 에이전트는 무엇인가요?" [ref=f4e766] [cursor=pointer]
+                - button "AI 에이전트는 어떤 역할을 하나요?" [ref=f4e780] [cursor=pointer]
+                - button "추천하는 AI 에이전트는 무엇인가요?" [ref=f4e794] [cursor=pointer]
+            - generic [ref=f4e805]:
+              - generic [ref=f4e807]:
+                - heading "동영상" [level=2] [ref=f4e808]
+                - button "검색결과에 관한 정보" [ref=f4e809] [cursor=pointer]
+              - generic [ref=f4e815]:
+                - generic [ref=f4e821]:
+                  - generic [ref=f4e822]:
+                    - link [ref=f4e824] [cursor=pointer]:
+                      - /url: https://www.youtube.com/watch?v=IgFhW3Hn4bU
+                      - heading "[DSBA Study] Agent AI 1주차 - AI 에이전트의 기초 개념과 정의 ... YouTube 서울대학교 산업공학과 DSBA 연구실 2026. 1. 14." [level=3] [ref=f4e825]:
+                        - generic [ref=f4e826]: "[DSBA Study] Agent AI 1주차 - AI 에이전트의 기초 개념과 정의 ..."
+                        - generic [ref=f4e830]:
+                          - generic [ref=f4e831]:
+                            - text: YouTube
+                            - generic [ref=f4e832]: · 서울대학교 산업공학과 DSBA 연구실
+                          - generic [ref=f4e833]: 2026. 1. 14.
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - text: YouTube
+                              - generic: · 서울대학교 산업공학과 DSBA 연구실
+                        - button "검색결과에 관한 정보" [ref=f4e834] [cursor=pointer]
+                  - button "서울대학교 산업공학과 DSBA 연구실님이 YouTube에 게시한 [DSBA Study] Agent AI 1주차 - AI 에이전트의 기초 개념과 정의 .... Google에서 재생. 23:49" [ref=f4e839] [cursor=pointer]:
+                    - generic [ref=f4e840]: 23:49
+                - generic [ref=f4e857]:
+                  - generic [ref=f4e858]:
+                    - generic [ref=f4e859]:
+                      - link [ref=f4e861] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=RsF2GlJtts4
+                        - heading "YouTube YouTube 카카오벤처스 Kakao Ventures 2025. 5. 22." [level=3] [ref=f4e862]:
+                          - generic [ref=f4e863]: YouTube
+                          - generic [ref=f4e867]:
+                            - generic [ref=f4e868]:
+                              - text: YouTube
+                              - generic [ref=f4e869]: · 카카오벤처스 Kakao Ventures
+                            - generic [ref=f4e870]: 2025. 5. 22.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - text: YouTube
+                                - generic: · 카카오벤처스 Kakao Ventures
+                          - button "검색결과에 관한 정보" [ref=f4e871] [cursor=pointer]
+                    - button "카카오벤처스 Kakao Ventures님이 YouTube에 게시한 YouTube. Google에서 재생. 13:26" [ref=f4e876] [cursor=pointer]:
+                      - generic [ref=f4e877]: 13:26
+                  - button "이 동영상의 주요 순간 17개" [ref=f4e896] [cursor=pointer]
+                - generic [ref=f4e916]:
+                  - generic [ref=f4e917]:
+                    - generic [ref=f4e918]:
+                      - link [ref=f4e920] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=w1QD28jkeAg
+                        - heading "AI 에이전트로 매출 100억 만든 스타트업 | 인핸스 이승현 YouTube EO Korea 2026. 4. 13." [level=3] [ref=f4e921]:
+                          - generic [ref=f4e922]: AI 에이전트로 매출 100억 만든 스타트업 | 인핸스 이승현
+                          - generic [ref=f4e926]:
+                            - generic [ref=f4e927]:
+                              - text: YouTube
+                              - generic [ref=f4e928]: · EO Korea
+                            - generic [ref=f4e929]: 2026. 4. 13.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - text: YouTube
+                                - generic: · EO Korea
+                          - button "검색결과에 관한 정보" [ref=f4e930] [cursor=pointer]
+                    - button "EO Korea님이 YouTube에 게시한 AI 에이전트로 매출 100억 만든 스타트업 | 인핸스 이승현. Google에서 재생. 11:05" [ref=f4e935] [cursor=pointer]:
+                      - generic [ref=f4e936]: 11:05
+                  - button "이 동영상의 주요 순간 4개" [ref=f4e952] [cursor=pointer]
+              - link "모든 동영상 보기" [ref=f4e964] [cursor=pointer]:
+                - /url: /search?sca_esv=77821bc6db13ead3&udm=7&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8ccDKAJ6BAhREAQ
+                - separator [ref=f4e965]
+                - generic [ref=f4e966]: 모두 보기
+            - generic [ref=f4e973]:
+              - heading "웹 검색결과" [level=2] [ref=f4e974]
+              - generic [ref=f4e975]:
+                - generic [ref=f4e978]:
+                  - link "지능형 에이전트 나무위키 https://namu.wiki › 지능형 에이전트" [ref=f4e980] [cursor=pointer]:
+                    - /url: https://namu.wiki/w/%EC%A7%80%EB%8A%A5%ED%98%95%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8
+                    - heading "지능형 에이전트" [level=3] [ref=f4e981]
+                    - generic [ref=f4e987]:
+                      - generic [ref=f4e988]: 나무위키
+                      - generic [ref=f4e990]: https://namu.wiki › 지능형 에이전트
+                  - button "검색결과에 관한 정보" [ref=f4e994] [cursor=pointer]
+                - generic [ref=f4e1000]:
+                  - generic [ref=f4e1001]: 2026. 7. 16. —
+                  - generic [ref=f4e1002]:
+                    - text: 지능형 에이전트 또는 인공지능 에이전트는
+                    - emphasis [ref=f4e1003]: 생성형 인공지능 기술의 한 분야
+                    - text: 로, 사람이 설정한 목표를 달성하기 위해 외부 개입 없이 독립적으로 전략 ...
+            - generic [ref=f4e1007]:
+              - generic [ref=f4e1010]:
+                - link "에이전틱 AI란? | AI 에이전트의 작동 방식 Cloudflare https://www.cloudflare.com › ai › what-is-agentic-ai" [ref=f4e1012] [cursor=pointer]:
+                  - /url: https://www.cloudflare.com/ko-kr/learning/ai/what-is-agentic-ai/
+                  - heading "에이전틱 AI란? | AI 에이전트의 작동 방식" [level=3] [ref=f4e1013]
+                  - generic [ref=f4e1019]:
+                    - generic [ref=f4e1020]: Cloudflare
+                    - generic [ref=f4e1022]: https://www.cloudflare.com › ai › what-is-agentic-ai
+                - button "검색결과에 관한 정보" [ref=f4e1026] [cursor=pointer]
+              - generic [ref=f4e1033]:
+                - text: AI 에이전트는
+                - emphasis [ref=f4e1034]: 인공 지능(AI)으로 구동되는 컴퓨터 프로그램
+                - text: 으로, 명확한 지침 없이도 인간 사용자를 지원하기 위해 자율적으로 작업을 수행할 수 있습니다. 챗봇과 같은 ...
+            - generic [ref=f4e1038]:
+              - generic [ref=f4e1041]:
+                - link "AI 에이전트란 무엇인가요? IBM https://www.ibm.com › kr-ko › think › topics › ai-agents" [ref=f4e1043] [cursor=pointer]:
+                  - /url: https://www.ibm.com/kr-ko/think/topics/ai-agents
+                  - heading "AI 에이전트란 무엇인가요?" [level=3] [ref=f4e1044]
+                  - generic [ref=f4e1050]:
+                    - generic [ref=f4e1051]: IBM
+                    - generic [ref=f4e1053]: https://www.ibm.com › kr-ko › think › topics › ai-agents
+                - button "검색결과에 관한 정보" [ref=f4e1057] [cursor=pointer]
+              - generic [ref=f4e1064]:
+                - text: 인공 지능(
+                - emphasis [ref=f4e1065]: AI
+                - text: )
+                - emphasis [ref=f4e1066]: 에이전트
+                - text: 는 사용자 또는 다른 시스템을 대신하여 자율적으로 작업을 수행할 수 있는 시스템 또는 프로그램을 말합니다.
+            - generic [ref=f4e1070]:
+              - generic [ref=f4e1073]:
+                - link "AI 에이전트란 무엇인가요? 종합 가이드 UiPath https://www.uipath.com › AI › AI Agents" [ref=f4e1075] [cursor=pointer]:
+                  - /url: https://www.uipath.com/ko/ai/ai-agents
+                  - heading "AI 에이전트란 무엇인가요? 종합 가이드" [level=3] [ref=f4e1076]
+                  - generic [ref=f4e1082]:
+                    - generic [ref=f4e1083]: UiPath
+                    - generic [ref=f4e1085]: https://www.uipath.com › AI › AI Agents
+                - button "검색결과에 관한 정보" [ref=f4e1089] [cursor=pointer]
+              - generic [ref=f4e1096]:
+                - text: AI 에이전트는
+                - emphasis [ref=f4e1097]: 가상 어시스턴트를 통해 문서 처리를 자동화
+                - text: 하고, 사례 파일을 추적하고, 기본적인 문의를 처리하여 더 중요한 태스크에 리소스를 활용할 수 있도록 합니다.
+            - region "광고" [ref=f4e1101]:
+              - generic [ref=f4e1102]:
+                - 'heading "광고: 검색 결과" [level=2] [ref=f4e1109]'
+                - generic [ref=f4e1110]:
+                  - generic [ref=f4e1117]:
+                    - generic [ref=f4e1122]:
+                      - generic [ref=f4e1123]:
+                        - link "AI에이전트 전문교육 칸트! - 노트북지원으로 부담없이 AI공부 kant.spartaclub.kr https://kant.spartaclub.kr" [ref=f4e1124] [cursor=pointer]:
+                          - /url: https://kant.spartaclub.kr/ai-agent
+                          - heading "AI에이전트 전문교육 칸트! - 노트북지원으로 부담없이 AI공부" [level=3] [ref=f4e1125]
+                          - generic [ref=f4e1131]:
+                            - generic [ref=f4e1132]: kant.spartaclub.kr
+                            - generic [ref=f4e1134]: https://kant.spartaclub.kr
+                        - button "이 광고가 표시된 이유" [ref=f4e1137] [cursor=pointer]
+                      - generic [ref=f4e1144]:
+                        - text: 자율 실행
+                        - emphasis [ref=f4e1145]: AI에이전트
+                        - text: 교육과정, 100% 국비지원, 전액무료 실무교육 프로젝트. 자비부담금 0원 + 취업 연계 지원까지,
+                        - emphasis [ref=f4e1146]: AI
+                        - text: 전문가가 될 때까지 함께 합니다. 포트폴리오까지 한번에. 프로젝트 기반의 커리큘럼.
+                    - generic [ref=f4e1151]:
+                      - generic [ref=f4e1152]:
+                        - link "개인 AI 비서 마이클로 | 24시간 일하는 AI 비서 | 설정 없이 바로 시작 myclaw.ai https://www.myclaw.ai" [ref=f4e1153] [cursor=pointer]:
+                          - /url: https://myclaw.ai/ko/openclaw
+                          - heading "개인 AI 비서 마이클로 | 24시간 일하는 AI 비서 | 설정 없이 바로 시작" [level=3] [ref=f4e1154]
+                          - generic [ref=f4e1160]:
+                            - generic [ref=f4e1161]: myclaw.ai
+                            - generic [ref=f4e1163]: https://www.myclaw.ai
+                        - button "이 광고가 표시된 이유" [ref=f4e1166] [cursor=pointer]
+                      - generic [ref=f4e1173]:
+                        - text: 30초 만에 준비 완료. 모두가 열광하는 개인
+                        - emphasis [ref=f4e1174]: AI
+                        - text: 어시스턴트, 지금 시작하세요. 채팅을 넘어 완성된 결과물. 목표만 주면 마이클로가 알아서 끝냅니다. Plug-and-Play OpenClaw. Always Online Agents.
+                      - generic [ref=f4e1175]: 지난달에 10만 번 이상 방문
+                  - 'button "광고: 검색 결과 숨기기" [ref=f4e1181] [cursor=pointer]':
+                    - separator [ref=f4e1182]
+        - generic [ref=f4e1189]:
+          - generic [ref=f4e1194]:
+            - heading "관련 검색어" [level=2] [ref=f4e1196]
+            - generic [ref=f4e1198]:
+              - generic [ref=f4e1199]:
+                - link "AI 에이전트 뜻" [ref=f4e1203] [cursor=pointer]:
+                  - /url: /search?sca_esv=77821bc6db13ead3&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EB%9C%BB&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ1QJ6BAg9EAE
+                - link "AI 에이전트 만들기" [ref=f4e1217] [cursor=pointer]:
+                  - /url: /search?sca_esv=77821bc6db13ead3&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EB%A7%8C%EB%93%A4%EA%B8%B0&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ1QJ6BAg8EAE
+                - link "AI 에이전트 사례" [ref=f4e1231] [cursor=pointer]:
+                  - /url: /search?sca_esv=77821bc6db13ead3&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EC%82%AC%EB%A1%80&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ1QJ6BAhHEAE
+                - link "AI 에이전트 종류" [ref=f4e1245] [cursor=pointer]:
+                  - /url: /search?sca_esv=77821bc6db13ead3&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EC%A2%85%EB%A5%98&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ1QJ6BAhGEAE
+              - generic [ref=f4e1256]:
+                - link "AI 에이전트 사용법" [ref=f4e1260] [cursor=pointer]:
+                  - /url: /search?sca_esv=77821bc6db13ead3&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EC%82%AC%EC%9A%A9%EB%B2%95&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ1QJ6BAhDEAE
+                - link "AI 에이전트 사이트" [ref=f4e1274] [cursor=pointer]:
+                  - /url: /search?sca_esv=77821bc6db13ead3&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EC%82%AC%EC%9D%B4%ED%8A%B8&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ1QJ6BAhBEAE
+                - link "AI 에이전트 활용 사례" [ref=f4e1288] [cursor=pointer]:
+                  - /url: /search?sca_esv=77821bc6db13ead3&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%ED%99%9C%EC%9A%A9+%EC%82%AC%EB%A1%80&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ1QJ6BAg_EAE
+                - link "AI 에이전트 클로드" [ref=f4e1302] [cursor=pointer]:
+                  - /url: /search?sca_esv=77821bc6db13ead3&q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%ED%81%B4%EB%A1%9C%EB%93%9C&sa=X&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ1QJ6BAg-EAE
+          - navigation [ref=f4e1313]:
+            - heading "페이지 탐색" [level=1] [ref=f4e1314]
+            - text: "1"
+            - link "Page 2" [ref=f4e1317] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=10&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8tMDegQIOhAE
+              - text: "2"
+            - link "Page 3" [ref=f4e1319] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=20&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8tMDegQIOhAG
+              - text: "3"
+            - link "Page 4" [ref=f4e1321] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=30&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8tMDegQIOhAI
+              - text: "4"
+            - link "Page 5" [ref=f4e1323] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=40&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8tMDegQIOhAK
+              - text: "5"
+            - link "Page 6" [ref=f4e1325] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=50&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8tMDegQIOhAM
+              - text: "6"
+            - link "Page 7" [ref=f4e1327] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=60&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8tMDegQIOhAO
+              - text: "7"
+            - link "Page 8" [ref=f4e1329] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=70&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8tMDegQIOhAQ
+              - text: "8"
+            - link "Page 9" [ref=f4e1331] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=80&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8tMDegQIOhAS
+              - text: "9"
+            - link "Page 10" [ref=f4e1333] [cursor=pointer]:
+              - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=90&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8tMDegQIOhAU
+              - text: "10"
+            - heading [level=2] [ref=f4e1335]:
+              - link "다음" [ref=f4e1336] [cursor=pointer]:
+                - /url: /search?q=AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8&sca_esv=77821bc6db13ead3&ei=cHhpaveLGPKA2roPseKPuQs&start=10&sa=N&sstk=AU9db-DcanlgarUCNurywegGimdKW1L0YTMjNVUc8q4d1Obc5UmsixURstfwCuSrp7Gdssyror8uAjoGfL6gkrnkbaTHYWl8Ld-O2Q&ved=2ahUKEwj3g4TQ_faVAxVygFYBHTHxI7cQ8NMDegQIOhAW
+        - navigation
+    - contentinfo [ref=f4e1339]:
+      - heading "바닥글 링크" [level=1] [ref=f4e1340]
+      - generic [ref=f4e1344]:
+        - generic [ref=f4e1346]:
+          - text: 대한민국
+          - generic [ref=f4e1348]:
+            - button "홍은동 서울특별시 서대문구 - IP 주소 기반" [ref=f4e1350] [cursor=pointer]:
+              - generic [ref=f4e1351]: 홍은동 서울특별시 서대문구
+              - generic [ref=f4e1353]:
+                - text: "-"
+                - generic [ref=f4e1354]: IP 주소 기반
+            - text: "-"
+            - button "위치 업데이트" [ref=f4e1356] [cursor=pointer]
+        - generic [ref=f4e1359]:
+          - link "도움말" [ref=f4e1360] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=ko&fg=1
+          - link "의견 보내기" [ref=f4e1361] [cursor=pointer]:
+            - /url: "#"
+          - link "개인정보처리방침" [ref=f4e1362] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=ko&fg=1
+          - link "약관" [ref=f4e1363] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=ko&fg=1
